@@ -10,7 +10,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/1306_ohlcv.csv",
-    "sha256": "de8465233cebaced1cc37c5068fe039412a27e7c37d0ae3b6504271dfa85f992",
+    "sha256": "bf7d3448dc0edc67bf2847f5872ddc1026f22591537ccf679274a7b825e5278e",
     "historical_dependency": "data/2026-11-23/1306_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -25,7 +25,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/1605_ohlcv.csv",
-    "sha256": "a364990828b3e24703bb14fe279fa8a3a52fa38484ced20e197d687076ee14f1",
+    "sha256": "c4603342821b92f9693ce42d0931081e947a48279cb6695610484c2b28e58326",
     "historical_dependency": "data/2026-11-23/1605_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -40,7 +40,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/2269_ohlcv.csv",
-    "sha256": "60702b39c1164db82d22d87a785c25fa3978bab5aa6dd77fefecb7e48bfae3b7",
+    "sha256": "786d2f96e4fad22a9656710f3376baed6237e944b8bb3ea85f6d4d37421785ce",
     "historical_dependency": "data/2026-11-23/2269_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -55,7 +55,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/2503_ohlcv.csv",
-    "sha256": "70f053e64ea8da8df4d8c3e9e667bebe57e6e3e9b5a9aca5d78ab962b3c087da",
+    "sha256": "7f1538af3e8f43d957905e344e861b88e8ba859a571e49199de0749fed940cd2",
     "historical_dependency": "data/2026-11-23/2503_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -70,7 +70,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/2914_ohlcv.csv",
-    "sha256": "f7ed654ec8305c7dcbd9b92b59232b28623014449527d7b3ec331b0898dc6d52",
+    "sha256": "e7aafc371926b4d14059b7d3a33750cfd2670b40a614e97e8ec6856df40f2a31",
     "historical_dependency": "data/2026-11-23/2914_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -85,7 +85,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4063_ohlcv.csv",
-    "sha256": "45340fc0d4aac83cda7765f6a0228f290961c28cebd6b0acf223b4de6958614e",
+    "sha256": "24935268a14c189c1d61999d09b7883e0ffd85b7e9b880f8f1230e2ea2be1fe8",
     "historical_dependency": "data/2026-11-23/4063_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -100,7 +100,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4502_ohlcv.csv",
-    "sha256": "cb7f8f979b58977be17b7ae4544a9defd4c6336d3039db8bce1b2e678a38f604",
+    "sha256": "d012c41974b4ba122d68db9817f5f90531b5c8d88df4dfc7981b61f20fb6e8a3",
     "historical_dependency": "data/2026-11-23/4502_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -115,7 +115,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4503_ohlcv.csv",
-    "sha256": "4c4e059aec70076e869ef2e51a2683e1870447ed3142816f56775fa2657ba5d0",
+    "sha256": "f9a9f41b6fc3ab1483fc6e9717f91b39952a5f38b18446cba58eab146e27d18d",
     "historical_dependency": "data/2026-11-23/4503_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -130,7 +130,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4519_ohlcv.csv",
-    "sha256": "50a62cd29ca5ff109d34c28895875eb121bc78c40498cb144e66d085576c0b57",
+    "sha256": "ab22b3025baf8cea1f6484bb9c38f74c16c61b47314cc3d1d31d81f9b187c52e",
     "historical_dependency": "data/2026-11-23/4519_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -145,7 +145,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4568_ohlcv.csv",
-    "sha256": "b18ab779362e65ca3cca2b1c415941ad1e6fe197e5738389a39285b38c5960a3",
+    "sha256": "659fb8560bd9cd114993f85d499066a560e362e0bdf94f11132cebe284798d65",
     "historical_dependency": "data/2026-11-23/4568_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -160,7 +160,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/4661_ohlcv.csv",
-    "sha256": "027387a8b48c8463aa2e6a94ab7e0a6a9d5f1ebbfa898d637e2b703173198c7b",
+    "sha256": "c37bad5a61754c9e03dbc3af849e20005adbeffa50c105c45aa422863d377f94",
     "historical_dependency": "data/2026-11-23/4661_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -175,7 +175,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/5020_ohlcv.csv",
-    "sha256": "f9d932f3d2131e7897db0f8db5eb0b5796326b6aeb9f353f13b15ee322d8c748",
+    "sha256": "d71b7417c034ce4fc37890f3a2ce189120eb32c9011a23421e6b9d862b27ad31",
     "historical_dependency": "data/2026-11-23/5020_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -190,7 +190,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6098_ohlcv.csv",
-    "sha256": "0a1a58bbc0cba5c1a783b0c01b391af588a2bbe01146c7bec88a99b5a01a8171",
+    "sha256": "8986be6719831fdf4a7fb349dd91f1f96c63032d2e53361c13cddfdd201f5741",
     "historical_dependency": "data/2026-11-23/6098_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -205,7 +205,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6301_ohlcv.csv",
-    "sha256": "89d5f7623f15a3b190bf2fb59b47af7051409c0d6dbb35bdcea783d98d7141b8",
+    "sha256": "5dd679fe08427f4ed50e0e441a0abf42a8435c39fc30d4e508e989bc42adf8f6",
     "historical_dependency": "data/2026-11-23/6301_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -220,7 +220,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6501_ohlcv.csv",
-    "sha256": "e80d048bc533498aca0513e71b0085c08161f0af1fab65f0ae506b1374698656",
+    "sha256": "4ebfe1333ba2bc96d37ddbcfa20ce8e1e6ef958f4237d1b983732fdb3de4ad1a",
     "historical_dependency": "data/2026-11-23/6501_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -235,7 +235,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6503_ohlcv.csv",
-    "sha256": "be10910cb904a23fd230aebb3f8f478a21dced9101ff6544aa4f3e59bb80e640",
+    "sha256": "b75c8ea2b8e489d9632ca297756ffafc1f2e8344968685a50f395467b385ba18",
     "historical_dependency": "data/2026-11-23/6503_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -250,7 +250,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6702_ohlcv.csv",
-    "sha256": "65dab1293facb68772206f946044be94a3eac56670a1a5050a112951a83fb79f",
+    "sha256": "fe111473e6b4eed27a28b8c80269b01b5bf94ac9ecbab8624673697ed6e23bd3",
     "historical_dependency": "data/2026-11-23/6702_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -265,7 +265,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6758_ohlcv.csv",
-    "sha256": "9f2d2887d1e53ee30711bb032f58273e7deded8ed80b5d9beeda7810cc99b2be",
+    "sha256": "c4d6c5e3e2bf7e06a796e5e030c29cf31ff1a6bfd87d3630388e1247e3204aaa",
     "historical_dependency": "data/2026-11-23/6758_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -280,7 +280,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/6857_ohlcv.csv",
-    "sha256": "9fbc8eb6fffb877442bbfdf3d589461159303b5ab2050617651bd6bad11a9558",
+    "sha256": "46d3a238170c847d33ee88e201207448be5cec8b30634610f5a3eed91d5784dc",
     "historical_dependency": "data/2026-11-23/6857_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -295,7 +295,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/7011_ohlcv.csv",
-    "sha256": "44d48e94f5e66045216f1aff07a6c1f452f1c7a31873e536d286c8c4fb5f1263",
+    "sha256": "0a7f454b799f84ca7c1bfa2733311d3c505a974cc6e620d168573cba15cbe595",
     "historical_dependency": "data/2026-11-23/7011_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -310,7 +310,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/7203_ohlcv.csv",
-    "sha256": "6ab1cafc808f18049c46843577ea63a6d420d556cce7271f97a49e6089e1d067",
+    "sha256": "b5afe7e19ccc93ab94e6ecc776a938d69241991f077e8553cbc1afc6349d9317",
     "historical_dependency": "data/2026-11-23/7203_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -325,7 +325,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/7267_ohlcv.csv",
-    "sha256": "bea38593dfc307dfe5a6d6d20795d7fc9bafcaea2f1c2b3332041e25ec0a3d51",
+    "sha256": "56932548b65db38f8ec8a2c293399c449c61d8c950bc83442edd9c7d67f060bf",
     "historical_dependency": "data/2026-11-23/7267_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -340,7 +340,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/7751_ohlcv.csv",
-    "sha256": "c5f3097221c4c55d3646148394bd12a0a9a3a0a2c76c37c6ddbc78d056b78c62",
+    "sha256": "99858fe794943583955c504d479b681be62c9f0d792b35e03dc86c2ca788279a",
     "historical_dependency": "data/2026-11-23/7751_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -355,7 +355,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8001_ohlcv.csv",
-    "sha256": "876f6100b89e99e9f23d591302c98a1c3a4f0649ba6a66fb010ba8cc76b63e5e",
+    "sha256": "471a75ce7b24b90aebc555d1953e1283b65ab130a79fd36d05a4b541c2d290f6",
     "historical_dependency": "data/2026-11-23/8001_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -370,7 +370,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8031_ohlcv.csv",
-    "sha256": "806b8aa11ad6dd445d2252ad9b7c6b16f3926800113f5be7023f826ec6fce1c1",
+    "sha256": "aaffc496bbb1c0603002ba387d9308cea9e5817040ea0c36ba560c27df6c78b7",
     "historical_dependency": "data/2026-11-23/8031_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -385,7 +385,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8053_ohlcv.csv",
-    "sha256": "607b991dad60718e34f182276b6f941ba5137a589944648911f7b945b77ac68d",
+    "sha256": "f9dfb240974e2486440df1c1e71cccfd31a2a225e9f03d813a403154b0fe9c00",
     "historical_dependency": "data/2026-11-23/8053_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -400,7 +400,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8058_ohlcv.csv",
-    "sha256": "7ee1b95fe9d446e2ac6864e3e11d24c6b3d01749e4726ec30fc536f68065ce4c",
+    "sha256": "0b1ed1f40312d990792e14b524c40af7ea648d557aa38e68213f64710f81a356",
     "historical_dependency": "data/2026-11-23/8058_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -415,7 +415,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8306_ohlcv.csv",
-    "sha256": "a33432cf7d3513bddec0243ee3c7a298b7f08cdc34f48a0bc39452780ec9238f",
+    "sha256": "59ab804a4512cdbae8211d6a3d5a0e5169ecc4f165c5cebb1a719ea5dacdcf92",
     "historical_dependency": "data/2026-11-23/8306_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -430,7 +430,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8316_ohlcv.csv",
-    "sha256": "33a77966f4e58898bd35b59a1b5b71be81f6b6cad95cca69faab09cd7c3a013f",
+    "sha256": "7d8be11b217ce71257138bae8a3e33b80d0dc6ab3edab6b80dab3702fba07470",
     "historical_dependency": "data/2026-11-23/8316_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -445,7 +445,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8411_ohlcv.csv",
-    "sha256": "cebbce75562e3fa980ff5ea864bfe9cebc03ad27f04732a1be380b8c31bb6100",
+    "sha256": "bf960e218e8191f2136abdd85c3b8585909034b4137e32ac43b31374fce9fe9e",
     "historical_dependency": "data/2026-11-23/8411_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -460,7 +460,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/8766_ohlcv.csv",
-    "sha256": "d9938c7f012dfdb952e6c2ba4f0f790955f9457300a6759c5732e0dfab75e276",
+    "sha256": "66bcb625b445c65476c90903d69b25a957d96791b0fd10efb9c3233b604bf112",
     "historical_dependency": "data/2026-11-23/8766_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -475,7 +475,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/9101_ohlcv.csv",
-    "sha256": "c58b5642ff2e3ec615dad638a9ac14f3648ddaedf4fc00f07d9c36493b5c0be2",
+    "sha256": "6904f0fc69c8e8a62c706b23c3adefd15619ad7027322820d86f67c10195d429",
     "historical_dependency": "data/2026-11-23/9101_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -490,7 +490,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/9432_ohlcv.csv",
-    "sha256": "278fdbc1aff7a2e369aa2d85437909518d51296f950e7a9948c7d4eaa18d9cc9",
+    "sha256": "91280ad120b319e81d030c7e8bbbd3f32c377a220edd81dffda0acd54588c232",
     "historical_dependency": "data/2026-11-23/9432_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   },
@@ -505,7 +505,7 @@
     "last_date": "2026-11-27",
     "failures": [],
     "path": "data/2026-11-30/9433_ohlcv.csv",
-    "sha256": "e79163142a09140d7674091d948ebf628bf324551516fd48e6ac9bf9e1c016c2",
+    "sha256": "1912c4736e21fad04429548385592ddc5d0a0a2f405ae0208a5dafc5ef4b8b8c",
     "historical_dependency": "data/2026-11-23/9433_ohlcv.csv",
     "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
   }
