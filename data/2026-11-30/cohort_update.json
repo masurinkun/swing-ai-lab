@@ -1,0 +1,44 @@
+{
+  "experiment_id": "EXP-2026-10-09",
+  "updated_at": "2026-11-30T08:02:07+09:00",
+  "last_closed_session": "2026-11-27",
+  "status": "active",
+  "open_cohort": {
+    "cohort_id": "EXP-2026-10-09-C20261116",
+    "entry_date": "2026-11-17",
+    "fixed_exit_date": "2026-12-01",
+    "A": "8001 was invalidated before a qualifying signal; 6758 qualified but had zero public-model allocation",
+    "B": {"instrument": "8001", "entry_price": 2376.5, "shares": 100, "status": "open", "close_2026_11_27": 2305.5},
+    "C": {"instrument": "1306", "entry_price": 408, "shares": 610, "status": "open", "close_2026_11_27": 401.4},
+    "D": "cash"
+  },
+  "prior_public_plan": {
+    "stock_code": "8766",
+    "order_date": "2026-11-24",
+    "entry_limit": 568,
+    "open": 578,
+    "status": "no_entry",
+    "reason": "opening price exceeded the pre-registered limit"
+  },
+  "cost_models": {
+    "hypothetical_base": {"one_way_fee_rate": 0.001, "one_way_slippage_rate": 0.001},
+    "hypothetical_stress": {"one_way_fee_rate": 0.001, "one_way_slippage_rate": 0.0035}
+  },
+  "cash_after_entry": {
+    "B_base": 788030, "B_stress": 786036, "C_base": 738286, "C_stress": 736199,
+    "A_base": 1000000, "A_stress": 1000000, "D_base": 1000000, "D_stress": 1000000
+  },
+  "nav_2026_11_27": {
+    "A_base": 1000000, "A_stress": 1000000,
+    "B_base": 1018580, "B_stress": 1016586,
+    "C_base": 983140, "C_stress": 981053,
+    "D_base": 1000000, "D_stress": 1000000
+  },
+  "notes": [
+    "hypothetical public research only; no real order",
+    "B/C entry prices and model quantities were fixed after the 2026-11-17 session",
+    "positions remain open through 2026-11-27; no future exit price or final P&L is recorded",
+    "A/B/C/D are independent JPY1,000,000 ledgers",
+    "the 8766 limit outcome is recorded from the 2026-11-24 open and was not backfilled"
+  ]
+}

@@ -1,0 +1,512 @@
+[
+  {
+    "stock_code": "1306",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/1306.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/1306_ohlcv.csv",
+    "sha256": "de8465233cebaced1cc37c5068fe039412a27e7c37d0ae3b6504271dfa85f992",
+    "historical_dependency": "data/2026-11-23/1306_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "1605",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/1605.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/1605_ohlcv.csv",
+    "sha256": "a364990828b3e24703bb14fe279fa8a3a52fa38484ced20e197d687076ee14f1",
+    "historical_dependency": "data/2026-11-23/1605_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "2269",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/2269.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/2269_ohlcv.csv",
+    "sha256": "60702b39c1164db82d22d87a785c25fa3978bab5aa6dd77fefecb7e48bfae3b7",
+    "historical_dependency": "data/2026-11-23/2269_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "2503",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/2503.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/2503_ohlcv.csv",
+    "sha256": "70f053e64ea8da8df4d8c3e9e667bebe57e6e3e9b5a9aca5d78ab962b3c087da",
+    "historical_dependency": "data/2026-11-23/2503_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "2914",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/2914.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/2914_ohlcv.csv",
+    "sha256": "f7ed654ec8305c7dcbd9b92b59232b28623014449527d7b3ec331b0898dc6d52",
+    "historical_dependency": "data/2026-11-23/2914_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4063",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4063.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4063_ohlcv.csv",
+    "sha256": "45340fc0d4aac83cda7765f6a0228f290961c28cebd6b0acf223b4de6958614e",
+    "historical_dependency": "data/2026-11-23/4063_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4502",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4502.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4502_ohlcv.csv",
+    "sha256": "cb7f8f979b58977be17b7ae4544a9defd4c6336d3039db8bce1b2e678a38f604",
+    "historical_dependency": "data/2026-11-23/4502_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4503",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4503.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4503_ohlcv.csv",
+    "sha256": "4c4e059aec70076e869ef2e51a2683e1870447ed3142816f56775fa2657ba5d0",
+    "historical_dependency": "data/2026-11-23/4503_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4519",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4519.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4519_ohlcv.csv",
+    "sha256": "50a62cd29ca5ff109d34c28895875eb121bc78c40498cb144e66d085576c0b57",
+    "historical_dependency": "data/2026-11-23/4519_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4568",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4568.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4568_ohlcv.csv",
+    "sha256": "b18ab779362e65ca3cca2b1c415941ad1e6fe197e5738389a39285b38c5960a3",
+    "historical_dependency": "data/2026-11-23/4568_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "4661",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/4661.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/4661_ohlcv.csv",
+    "sha256": "027387a8b48c8463aa2e6a94ab7e0a6a9d5f1ebbfa898d637e2b703173198c7b",
+    "historical_dependency": "data/2026-11-23/4661_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "5020",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/5020.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/5020_ohlcv.csv",
+    "sha256": "f9d932f3d2131e7897db0f8db5eb0b5796326b6aeb9f353f13b15ee322d8c748",
+    "historical_dependency": "data/2026-11-23/5020_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6098",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6098.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6098_ohlcv.csv",
+    "sha256": "0a1a58bbc0cba5c1a783b0c01b391af588a2bbe01146c7bec88a99b5a01a8171",
+    "historical_dependency": "data/2026-11-23/6098_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6301",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6301.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6301_ohlcv.csv",
+    "sha256": "89d5f7623f15a3b190bf2fb59b47af7051409c0d6dbb35bdcea783d98d7141b8",
+    "historical_dependency": "data/2026-11-23/6301_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6501",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6501.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6501_ohlcv.csv",
+    "sha256": "e80d048bc533498aca0513e71b0085c08161f0af1fab65f0ae506b1374698656",
+    "historical_dependency": "data/2026-11-23/6501_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6503",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6503.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6503_ohlcv.csv",
+    "sha256": "be10910cb904a23fd230aebb3f8f478a21dced9101ff6544aa4f3e59bb80e640",
+    "historical_dependency": "data/2026-11-23/6503_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6702",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6702.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6702_ohlcv.csv",
+    "sha256": "65dab1293facb68772206f946044be94a3eac56670a1a5050a112951a83fb79f",
+    "historical_dependency": "data/2026-11-23/6702_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6758",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6758.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6758_ohlcv.csv",
+    "sha256": "9f2d2887d1e53ee30711bb032f58273e7deded8ed80b5d9beeda7810cc99b2be",
+    "historical_dependency": "data/2026-11-23/6758_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "6857",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/6857.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/6857_ohlcv.csv",
+    "sha256": "9fbc8eb6fffb877442bbfdf3d589461159303b5ab2050617651bd6bad11a9558",
+    "historical_dependency": "data/2026-11-23/6857_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "7011",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/7011.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/7011_ohlcv.csv",
+    "sha256": "44d48e94f5e66045216f1aff07a6c1f452f1c7a31873e536d286c8c4fb5f1263",
+    "historical_dependency": "data/2026-11-23/7011_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "7203",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/7203.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/7203_ohlcv.csv",
+    "sha256": "6ab1cafc808f18049c46843577ea63a6d420d556cce7271f97a49e6089e1d067",
+    "historical_dependency": "data/2026-11-23/7203_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "7267",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/7267.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/7267_ohlcv.csv",
+    "sha256": "bea38593dfc307dfe5a6d6d20795d7fc9bafcaea2f1c2b3332041e25ec0a3d51",
+    "historical_dependency": "data/2026-11-23/7267_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "7751",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/7751.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/7751_ohlcv.csv",
+    "sha256": "c5f3097221c4c55d3646148394bd12a0a9a3a0a2c76c37c6ddbc78d056b78c62",
+    "historical_dependency": "data/2026-11-23/7751_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8001",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8001.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8001_ohlcv.csv",
+    "sha256": "876f6100b89e99e9f23d591302c98a1c3a4f0649ba6a66fb010ba8cc76b63e5e",
+    "historical_dependency": "data/2026-11-23/8001_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8031",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8031.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8031_ohlcv.csv",
+    "sha256": "806b8aa11ad6dd445d2252ad9b7c6b16f3926800113f5be7023f826ec6fce1c1",
+    "historical_dependency": "data/2026-11-23/8031_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8053",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8053.T/history?page=1"
+    ],
+    "rows": 111,
+    "first_date": "2026-06-16",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8053_ohlcv.csv",
+    "sha256": "607b991dad60718e34f182276b6f941ba5137a589944648911f7b945b77ac68d",
+    "historical_dependency": "data/2026-11-23/8053_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8058",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8058.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8058_ohlcv.csv",
+    "sha256": "7ee1b95fe9d446e2ac6864e3e11d24c6b3d01749e4726ec30fc536f68065ce4c",
+    "historical_dependency": "data/2026-11-23/8058_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8306",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8306.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8306_ohlcv.csv",
+    "sha256": "a33432cf7d3513bddec0243ee3c7a298b7f08cdc34f48a0bc39452780ec9238f",
+    "historical_dependency": "data/2026-11-23/8306_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8316",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8316.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8316_ohlcv.csv",
+    "sha256": "33a77966f4e58898bd35b59a1b5b71be81f6b6cad95cca69faab09cd7c3a013f",
+    "historical_dependency": "data/2026-11-23/8316_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8411",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8411.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8411_ohlcv.csv",
+    "sha256": "cebbce75562e3fa980ff5ea864bfe9cebc03ad27f04732a1be380b8c31bb6100",
+    "historical_dependency": "data/2026-11-23/8411_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "8766",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/8766.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/8766_ohlcv.csv",
+    "sha256": "d9938c7f012dfdb952e6c2ba4f0f790955f9457300a6759c5732e0dfab75e276",
+    "historical_dependency": "data/2026-11-23/8766_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "9101",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/9101.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/9101_ohlcv.csv",
+    "sha256": "c58b5642ff2e3ec615dad638a9ac14f3648ddaedf4fc00f07d9c36493b5c0be2",
+    "historical_dependency": "data/2026-11-23/9101_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "9432",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/9432.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/9432_ohlcv.csv",
+    "sha256": "278fdbc1aff7a2e369aa2d85437909518d51296f950e7a9948c7d4eaa18d9cc9",
+    "historical_dependency": "data/2026-11-23/9432_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  },
+  {
+    "stock_code": "9433",
+    "retrieved_at": "2026-11-30T08:02:07+09:00",
+    "source_urls": [
+      "https://finance.yahoo.co.jp/quote/9433.T/history?page=1"
+    ],
+    "rows": 108,
+    "first_date": "2026-06-19",
+    "last_date": "2026-11-27",
+    "failures": [],
+    "path": "data/2026-11-30/9433_ohlcv.csv",
+    "sha256": "e79163142a09140d7674091d948ebf628bf324551516fd48e6ac9bf9e1c016c2",
+    "historical_dependency": "data/2026-11-23/9433_ohlcv.csv",
+    "adjustment_note": "Provider raw OHLCV and adjusted close stored separately; latest page merged with prior archived history; corporate events independently checked for selected names"
+  }
+]
