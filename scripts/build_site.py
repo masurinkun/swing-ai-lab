@@ -14,11 +14,18 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable
 from zoneinfo import ZoneInfo
-from research_checks import aggregate_trades, validate
+from research_checks import aggregate_trades, trade_pnl, validate
 
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE_SOURCE = ROOT / "site"
+READINESS_LABELS = {
+    "capital_limit": "資金枠超過",
+    "risk_limit": "予定損失の上限超過",
+    "waiting_signal": "反発条件待ち",
+    "order_ready": "注文可能",
+    "unknown": "未確認",
+}
 REPORT_GROUPS = (
     ("screening", "銘柄選定", "週次の候補選定と売買計画"),
     ("reviews", "事後評価", "推薦後の値動きと振り返り"),
@@ -290,6 +297,8 @@ class SiteBuilder:
     def __init__(self, output: Path) -> None:
         self.output = output
         self.recommendations = read_csv(ROOT / "history/recommendations.csv")
+        self.readiness = {(r["recommendation_date"], r["stock_code"]): r["at_screening"]
+                          for r in read_csv(ROOT / "history/order_readiness.csv")}
         self.evaluations = read_csv(ROOT / "history/evaluations.csv")
         self.audits = read_csv(ROOT / "history/audit.csv")
         self.trades = read_csv(ROOT / "history/trade_results.csv")
@@ -444,9 +453,15 @@ class SiteBuilder:
                         resolved_href += f"#{fragment}"
                     return resolved_href
 
+                weekly_summary = ""
+                if folder == "screening":
+                    selected = [r for r in self.recommendations if r["report_file"] == relative_source]
+                    if selected:
+                        weekly_summary = f"<p>{self.week_summary(selected)}</p>"
+
                 article = f"""
 <section class="page-hero page-hero--compact">
-  <div class="shell"><p class="eyebrow">REPORT / {folder.upper()}</p><h1>{html.escape(title)}</h1><p>正本ファイル: {html.escape(relative_source)}</p></div>
+  <div class="shell"><p class="eyebrow">REPORT / {folder.upper()}</p><h1>{html.escape(title)}</h1>{weekly_summary}<p>正本ファイル: {html.escape(relative_source)}</p></div>
 </section>
 <div class="shell article-layout">
   <article class="prose report-prose">{markdown_to_html(markdown, resolve_report_link)}</article>
@@ -478,7 +493,7 @@ class SiteBuilder:
         latest = self.latest_recommendations()
         latest_date = latest[0].get("recommendation_date", "") if latest else ""
         market = self.latest_market()
-        evaluation_count = sum(r.get("audit_status") == "verified" and r.get("status") == "closed" for r in self.trades)
+        evaluation_count = sum(r.get("audit_status") == "verified" and r.get("status") == "closed" and r.get("cost_model_id") == "hypothetical_base" for r in self.trades)
         cards = "".join(self.recommendation_card(row, "") for row in latest)
         if not cards:
             cards = self.empty_state("現在、公開中の推薦はありません", "条件が弱い週は無理に候補を追加しません。")
@@ -504,12 +519,12 @@ class SiteBuilder:
 </section>
 <section class="metric-band"><div class="shell metric-grid">
   <div><span>最新候補</span><strong>{len(latest)}</strong><small>銘柄</small></div>
-  <div><span>検証済み確定取引</span><strong>{evaluation_count}</strong><small>件</small></div>
+  <div><span>比較戦略を含む決済済み取引</span><strong>{evaluation_count}</strong><small>件</small></div>
   <div><span>現行ルール</span><strong class="metric-text">{html.escape(self.rule_version)}</strong><small>version</small></div>
   <div><span>推薦基準日</span><strong class="metric-text">{format_date(latest_date)}</strong><small>as of</small></div>
 </div></section>
 <section class="section shell">
-  <div class="section-heading"><div><p class="eyebrow">LATEST SELECTION</p><h2>最新の選定記録</h2><p>{format_date(latest_date)} 時点の記録。監査保留の旧計画は再審査が必要です。現在の注文計画ではありません。</p></div><a class="text-link" href="recommendations/">すべての推薦を見る →</a></div>
+  <div class="section-heading"><div><p class="eyebrow">LATEST SELECTION</p><h2>最新の選定記録</h2><p><strong>{self.week_summary(latest)}</strong></p><p>{format_date(latest_date)} 時点の記録。監査保留の旧計画は再審査が必要です。現在の注文計画ではありません。</p></div><a class="text-link" href="recommendations/">すべての推薦を見る →</a></div>
   <div class="stock-grid">{cards}</div>
 </section>
 <section class="section section--tint"><div class="shell process-grid">
@@ -539,7 +554,7 @@ class SiteBuilder:
         for date in sorted(grouped, reverse=True):
             rows = sorted(grouped[date], key=lambda row: safe_float(row.get("rank")) or 999)
             sections.append(
-                f'<section class="recommendation-group"><div class="date-heading"><h2>{format_date(date)}</h2><span>{len(rows)}銘柄</span></div><div class="stock-grid">'
+                f'<section class="recommendation-group"><div class="date-heading"><h2>{format_date(date)}</h2><span>{self.week_summary(rows)}</span></div><div class="stock-grid">'
                 + "".join(self.recommendation_card(row, "../") for row in rows)
                 + "</div></section>"
             )
@@ -560,30 +575,108 @@ class SiteBuilder:
             depth=1,
         )
 
+    def week_summary(self, rows: list[dict[str, str]]) -> str:
+        states = [self.readiness.get((r["recommendation_date"], r["stock_code"])) for r in rows]
+        if rows and all(state in READINESS_LABELS and state != "unknown" for state in states):
+            count = f'{states.count("order_ready")}銘柄'
+        else:
+            count = "未確認"
+        return f"選定 {len(rows)}銘柄 ／ 公開モデルで注文可能 {count}"
+
+    def selection_results(self) -> str:
+        marks = {(r["recommendation_date"], r["stock_code"], r["horizon_sessions"]): r
+                 for r in read_csv(ROOT / "history/mark_returns.csv") if r["audit_status"] == "verified"}
+        schedule = read_csv(ROOT / "history/evaluation_schedule.csv")
+        deadlines = {(r["recommendation_date"], r["stock_code"], r["horizon_sessions"]): r for r in schedule}
+        as_of = max((r["as_of"] for r in schedule), default="")
+        legacy = {(r["recommendation_date"], r["stock_code"]) for r in self.audits}
+        candidates = [r for r in self.recommendations if (r["recommendation_date"], r["stock_code"]) not in legacy]
+        keys = {(r["recommendation_date"], r["stock_code"]) for r in candidates}
+        horizons = ("5", "10", "20")
+        summaries = []
+        for horizon in horizons:
+            values = [float(r["return_pct"]) for (day, code, h), r in marks.items()
+                      if h == horizon and (day, code) in keys]
+            average = format_percent(sum(values) / len(values)) if values else "未集計"
+            summaries.append(f'<div><span>{horizon}営業日後の平均</span><strong>{average}</strong>'
+                             f'<small>上昇 {sum(v > 0 for v in values)}件 ／ 評価済み {len(values)}件</small></div>')
+
+        rows = []
+        evaluated = {(day, code) for day, code, _ in marks}
+        trades = defaultdict(list)
+        for trade in self.trades:
+            if (trade["strategy_id"], trade["protocol_id"], trade["cost_model_id"]) == ("A", "EP-1", "hypothetical_base"):
+                trades[trade["recommendation_date"], trade["stock_code"]].append(trade)
+        def display_order(rec):
+            key = (rec["recommendation_date"], rec["stock_code"])
+            return key in evaluated, key[0]
+
+        for rec in sorted(candidates, key=display_order, reverse=True):
+            key = (rec["recommendation_date"], rec["stock_code"])
+            cells = []
+            opening = "基準日後" if as_of and key[0] >= as_of else "未確認"
+            for horizon in horizons:
+                mark = marks.get((*key, horizon))
+                due = deadlines.get((*key, horizon), {})
+                if mark:
+                    opening = f'{format_price(mark["base_open"])}円<br><small>{html.escape(mark["base_date"])}</small>'
+                    value = format_percent(mark["return_pct"])
+                elif due.get("status") == "not_due":
+                    value = f'期限前<br><small>{html.escape(due["due_date"])}</small>'
+                else:
+                    value = "未確認"
+                cells.append(f'<td data-label="{horizon}営業日">{value}</td>')
+            state = READINESS_LABELS.get(self.readiness.get(key), "未確認")
+            outcomes = []
+            for trade in trades[key]:
+                status = trade["status"]
+                if trade["audit_status"] != "verified":
+                    outcomes.append("検証中")
+                elif status == "closed":
+                    outcomes.append(f'決済済み {trade_pnl(trade):+,.0f}円')
+                else:
+                    outcomes.append({"open": "保有中", "pending": "注文待ち", "no_entry": "未約定",
+                                     "ambiguous": "判定不能"}[status])
+            outcome = "・".join(outcomes) or "約定記録なし"
+            name = html.escape(rec["stock_name"])
+            link = self.report_url(rec["report_file"], "../")
+            rows.append(f'<tr><th scope="row"><a href="{link}">{name}</a><small>{html.escape(key[1])} ／ 推薦 {html.escape(key[0])}</small></th>'
+                        f'<td data-label="翌営業日の始値">{opening}</td>{"".join(cells)}'
+                        f'<td data-label="推薦時の注文可否">{state}</td><td data-label="条件付き売買の結果">{outcome}</td></tr>')
+
+        return f"""<section class="page-hero returns-hero"><div class="shell">
+<p class="eyebrow">推薦結果</p><h1>仮に買っていたら？</h1>
+<p>推薦翌営業日の始値で買い、各期間の終値まで持った場合の平均騰落率です。</p>
+<div class="holding-summary">{''.join(summaries)}</div>
+<p class="holding-note">評価基準日 {format_date(as_of)} ／ 費用・配当を除く。各期間に達した銘柄を同じ重みで集計。</p>
+</div></section>
+<div class="shell page-content results-content"><section class="content-card"><h2>銘柄ごとの成績</h2>
+<p>買い条件を満たさなかった候補も値動きを追います。評価済みの銘柄を先に表示します。条件付き売買の欄には、公開モデルでの約定状況と決済後の損益を載せています。</p>
+<div class="table-scroll"><table class="selection-returns"><thead><tr><th>銘柄・推薦日</th><th>翌営業日の始値</th>
+<th>5営業日</th><th>10営業日</th><th>20営業日</th><th>推薦時の注文可否</th><th>条件付き売買の結果</th></tr></thead>
+<tbody>{''.join(rows)}</tbody></table></div></section>"""
+
     def build_results(self) -> None:
         populations = aggregate_trades(self.trades)
-        closed = sum(g['count'] for g in populations)
-        pending = sum(r.get('status') in {'pending', 'open'} for r in self.trades)
-        ambiguous = sum(r.get('status') == 'ambiguous' for r in self.trades)
-        metrics = f"""<div class="results-metrics">
-<div><span>検証済み確定取引</span><strong>{closed}</strong><small>件・仮想取引</small></div>
-<div><span>新方式の評価中</span><strong>{pending}</strong><small>件</small></div>
-<div><span>新方式の判定不能</span><strong>{ambiguous}</strong><small>件</small></div>
-<div><span>旧推薦の監査保留</span><strong>{len(self.audits)}</strong><small>件・成績から除外</small></div></div>"""
         rows = []
+        strategies = {"A": "条件付き売買", "B": "推薦銘柄の単純保有", "C": "TOPIX連動ETF", "D": "現金"}
+        costs = {"hypothetical_base": "基準費用", "hypothetical_stress": "高めの費用"}
         for g in populations:
-            rows.append(f"<tr><td>{html.escape(g['strategy'])} / {html.escape(g['protocol'])}<br>{html.escape(g['cost_model'])}</td><td>{g['start']}〜{g['end']}</td><td>{g['count']}</td><td>{format_percent(g['win_rate'])}</td><td>{format_percent(g['average_return'])}</td><td>{format_number(g['pf'],2)}</td><td>{format_number(g['pnl'],2)}</td></tr>")
+            rows.append(f"<tr><td>{html.escape(strategies.get(g['strategy'], g['strategy']))} / {html.escape(g['protocol'])}<br>{html.escape(costs.get(g['cost_model'], g['cost_model']))}</td><td>{g['start']}〜{g['end']}</td><td>{g['count']}</td><td>{format_percent(g['win_rate'])}</td><td>{format_percent(g['average_return'])}</td><td>{format_number(g['pf'],2)}</td><td>{format_number(g['pnl'],2)}</td></tr>")
         verified = ('<div class="table-scroll"><table><thead><tr><th>戦略 / 方法 / 費用</th><th>取引期間</th><th>件数</th><th>勝率</th><th>平均取引リターン</th><th>PF</th><th>ネット損益・円</th></tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>') if rows else self.empty_state('検証済み成績はまだありません', '勝率・PF・期待値は算定不能です。旧方式の5勝1敗は検証済みの運用成果として採用しません。')
         legacy = []
         recs = {(r['recommendation_date'],r['stock_code']):r for r in self.recommendations}
         for a in self.audits:
             r = recs[(a['recommendation_date'],a['stock_code'])]
             legacy.append(f"<tr><td>{a['recommendation_date']}</td><td>{html.escape(r['stock_code'])}<br>{html.escape(r['stock_name'])}</td><td>{html.escape(a['legacy_result'])}（旧主張）</td><td>監査保留</td><td>{html.escape(a['required_evidence'])}</td></tr>")
-        body = f"""<section class="page-hero"><div class="shell"><p class="eyebrow">PERFORMANCE AUDIT</p><h1>推薦結果と検証状態</h1><p>同じ戦略・評価方法・コスト条件の検証済み確定取引だけを集計します。</p></div></section>
-<div class="shell page-content">{metrics}<section class="content-card"><h2>新方式の仮想取引成績</h2>{verified}<p>平均取引リターンは資金全体の収益率ではありません。配当・費用が不明の取引は集計対象外です。戦略間比較は同期間・同資金の月次レビューで行います。</p></section>
+        closed_a = sum(g["count"] for g in populations if (g["strategy"], g["cost_model"]) == ("A", "hypothetical_base"))
+        monthlies = sorted(url for path, url in self.report_index.items() if path.startswith("reports/monthly/"))
+        monthly_link = f'<p><a class="text-link" href="../{monthlies[-1]}">最新の月次レビューを読む →</a></p>' if monthlies else ""
+        body = self.selection_results() + f"""<section class="content-card"><h2>資金枠内で売買した場合</h2>
+<p>条件付き売買の決済は{closed_a}件です。反発を確認した後に指値を出します。単純保有とTOPIX連動ETFは、翌営業日の始値から10営業日保有します。表には決済済みの取引を載せています。</p>{monthly_link}{verified}<p>平均取引リターンは資金全体の収益率ではありません。配当・費用が不明の取引は集計対象外です。戦略間比較は同期間・同資金の月次レビューで行います。</p></section>
 <section class="method-note"><div><h2>2026年10月9日から評価方法を修正</h2></div><div><p>旧評価の約定時刻・価格条件・集計基準に不備を確認しました。元記録を保存して監査し、未検証の数字を成果として表示しません。</p><a href="../reports/experiments/2026-10-09/">監査と修正内容</a> / <a href="../rules/evaluation_protocol/">約定・集計方法</a> / <a href="../rules/experiment_protocol/">比較検証</a></div></section>
 <section class="content-card"><h2>旧推薦の監査一覧</h2><p>勝ち・負け・未約定は旧報告の主張です。すべて再検証対象であり、勝敗確定や評価完了を意味しません。</p><div class="table-scroll"><table><thead><tr><th>推薦日</th><th>銘柄</th><th>旧記録</th><th>現在の扱い</th><th>必要な証拠</th></tr></thead><tbody>{''.join(legacy)}</tbody></table></div></section></div>"""
-        self.page('results/index.html',title='推薦結果と検証状態',description='検証済み仮想取引と旧推薦の監査状態を分けて表示します。',body=body,active='results',depth=1)
+        self.page('results/index.html',title='推薦結果｜仮に買っていたら？',description='推薦翌営業日の始値から5・10・20営業日後の騰落率と、条件付き売買の損益を公開しています。',body=body,active='results',depth=1)
 
     def build_methodology(self) -> None:
         for name in ['evaluation_protocol', 'experiment_protocol']:

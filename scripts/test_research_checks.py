@@ -55,6 +55,48 @@ class ResearchTests(unittest.TestCase):
     def test_repository_consistency(self):
         self.assertEqual(validate(),[])
 
+    def test_month_end_reconciles_open_benchmark_costs_and_nav(self):
+        from decimal import Decimal as D, ROUND_HALF_UP
+        from research_checks import read_rows
+
+        folder = ROOT / "data/2026-11-month-end"
+        snapshot = json.loads((folder / "reconciliation.json").read_text())
+        config = json.loads((ROOT / snapshot["cost_config"]).read_text())
+        costs = {r["id"]: r for r in config["cost_models"]}
+        rows = read_rows(ROOT / "history/portfolio_daily.csv")
+        trades = read_rows(ROOT / "history/trade_results.csv")
+        for row in (r for r in rows if r["date"] == snapshot["as_of"]):
+            arm, cost = row["strategy_id"], row["cost_model_id"]
+            previous = next(r for r in rows if r["date"] == "2026-11-06"
+                            and r["strategy_id"] == arm and r["cost_model_id"] == cost)
+            cash, market_value = D(previous["cash_jpy"]), D(0)
+            for position in snapshot["positions"]:
+                if (position["arm"], position["cost"]) != (arm, cost):
+                    continue
+                prices = {r["date"]: r for r in read_rows(folder / (position["code"] + "_ohlcv.csv"))}
+                shares = D(position["shares"])
+                gross = D(prices[position["day"]]["open"]) * shares
+                for item, rate in [("fees", "fee_bps_each_side"), ("slippage", "slippage_bps_each_side")]:
+                    charge = (gross * D(costs[cost][rate]) / 10000).quantize(D(1), rounding=ROUND_HALF_UP)
+                    self.assertEqual(charge, position[item])
+                    cash -= charge
+                self.assertTrue(any(t["strategy_id"] == arm and t["cost_model_id"] == cost
+                                    and t["entry_date"] == position["day"] and t["stock_code"] == position["code"]
+                                    and D(t["shares"]) == shares for t in trades))
+                cash -= gross
+                market_value += D(prices[snapshot["as_of"]]["close"]) * shares
+            self.assertEqual(cash + market_value, D(row["nav_jpy"]))
+
+    def test_week_summary_preserves_missing_readiness(self):
+        from build_site import SiteBuilder
+        builder = SiteBuilder(Path("."))
+        rec = {"recommendation_date": "2026-11-30", "stock_code": "X"}
+        key = (rec["recommendation_date"], rec["stock_code"])
+        for state, expected in [(None, "未確認"), ("unknown", "未確認"), ("waiting_signal", "0銘柄"),
+                                ("capital_limit", "0銘柄"), ("order_ready", "1銘柄")]:
+            builder.readiness = {} if state is None else {key: state}
+            self.assertTrue(builder.week_summary([rec]).endswith(expected))
+
     def test_site_excludes_legacy_metrics_and_private_settings(self):
         from build_site import SiteBuilder
         profile=ROOT/'.local/operating_profile.json'

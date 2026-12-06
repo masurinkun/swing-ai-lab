@@ -1,0 +1,96 @@
+{
+  "as_of": "2026-11-30",
+  "opening_cash_source": "data/2026-11-09/cohort_update.json",
+  "registrations": [
+    "data/2026-11-16/cohort_registration.json",
+    "data/2026-11-23/cohort_registration.json"
+  ],
+  "prior_snapshots": [
+    "data/2026-11-23/cohort_update.json",
+    "data/2026-11-30/cohort_update.json"
+  ],
+  "cost_config": "rules/experiment_config.json",
+  "positions": [
+    {
+      "cost": "hypothetical_base",
+      "arm": "B",
+      "code": "8001",
+      "day": "2026-11-17",
+      "shares": 100,
+      "open": "2376.5",
+      "fees": 238,
+      "slippage": 238
+    },
+    {
+      "cost": "hypothetical_base",
+      "arm": "C",
+      "code": "1306",
+      "day": "2026-11-17",
+      "shares": 610,
+      "open": "408",
+      "fees": 249,
+      "slippage": 249
+    },
+    {
+      "cost": "hypothetical_base",
+      "arm": "B",
+      "code": "8766",
+      "day": "2026-11-24",
+      "shares": 400,
+      "open": "578",
+      "fees": 231,
+      "slippage": 231
+    },
+    {
+      "cost": "hypothetical_base",
+      "arm": "C",
+      "code": "1306",
+      "day": "2026-11-24",
+      "shares": 630,
+      "open": "392",
+      "fees": 247,
+      "slippage": 247
+    },
+    {
+      "cost": "hypothetical_stress",
+      "arm": "B",
+      "code": "8001",
+      "day": "2026-11-17",
+      "shares": 100,
+      "open": "2376.5",
+      "fees": 238,
+      "slippage": 594
+    },
+    {
+      "cost": "hypothetical_stress",
+      "arm": "C",
+      "code": "1306",
+      "day": "2026-11-17",
+      "shares": 610,
+      "open": "408",
+      "fees": 249,
+      "slippage": 622
+    },
+    {
+      "cost": "hypothetical_stress",
+      "arm": "B",
+      "code": "8766",
+      "day": "2026-11-24",
+      "shares": 400,
+      "open": "578",
+      "fees": 231,
+      "slippage": 578
+    },
+    {
+      "cost": "hypothetical_stress",
+      "arm": "C",
+      "code": "1306",
+      "day": "2026-11-24",
+      "shares": 630,
+      "open": "392",
+      "fees": 247,
+      "slippage": 617
+    }
+  ],
+  "method": "Daily NAV equals November 6 cash less entry principal and each one-way cost rounded to nearest yen, plus daily close times shares. Flat cash November 9-16. November entitlement: none. November 24 B/C allocations were omitted in the weekly NAV. Stress slippage on November 17 corrected from 35 bp to the registered 25 bp."
+}
