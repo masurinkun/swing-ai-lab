@@ -9,6 +9,8 @@ from pathlib import Path
 from statistics import mean
 from zoneinfo import ZoneInfo
 
+from selection_comparison import validate_accounts
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -205,6 +207,10 @@ def validate(root=ROOT):
             check(number(r['cash_jpy'])>=0,'Negative cash in cash-only model')
             check((root/r['source_file']).is_file(),'NAV evidence missing')
         except ValueError: errors.append('Invalid NAV')
+    try:
+        validate_accounts(root, plans, trades, navs)
+    except (ValueError, KeyError, ArithmeticError, OSError, TypeError) as e:
+        errors.append(f"Selection comparison: {e}")
     try: aggregate_trades(trades)
     except (ValueError,KeyError,ZeroDivisionError) as e: errors.append(str(e))
     return errors

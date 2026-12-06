@@ -33,3 +33,10 @@ CSVを正本とする。空欄は不明・未到来で、0と区別する。金�
 ## 推薦時点の注文可否
 
 `order_readiness.csv` は推薦日・銘柄コードの組で、公開モデルの条件付き売買の推薦時点の判定と根拠ファイルを記録する。注文可能は `order_ready`、反発条件待ちは `waiting_signal`、資金枠超過は `capital_limit`、予定損失超過は `risk_limit`、未確認は `unknown`。判定は推薦時点で固定し、後日の結果は `trade_results.csv` へ記録する。週内に未確認・未登録があれば注文可能数は未確認と表示する。
+
+## 並行する選定方法の比較（EXP-2026-12-07）
+
+- `selection_runs.csv` に週ごとの `screening_date,registered_at,status` を記録する。選定時のJST時刻を両方式で共有する。完了は `registered`、資料不足は `incomplete`。候補ゼロの完了週も記録する。
+- 完了週は `data/YYYY-MM-DD/selection_pool.csv` に `priority,stock_code,sector,lot_size,entry_limit,stop_price,target_price,terms_file` を保存する。資金判定前の共通順位で、推薦外も含む全ての適格候補を並べる。ゼロ件ならヘッダーのみ。各銘柄のシグナル、価格帯、無効化、期限、採点根拠を記した同週のファイルを `terms_file` に指定する。比較に使う入力を確定時にハッシュ付きで保存し、元ファイルを後から上書きしない。
+- 従来方式は `recommendations.csv` をそのまま使う。新方式だけの銘柄はここへ追加しない。`python3 scripts/selection_comparison.py --date YYYY-MM-DD` が両方式の銘柄を出力する。
+- `portfolio_daily.csv` の `experiment_id` は `EXP-2026-12-07`、`strategy_id` は `original` と `affordable`。資金移動はしない。これらの戦略IDは同実験専用。計画・取引は既存の台帳に同じ戦略IDで登録し、IDの先頭を `EXP-2026-12-07-` とする。基準・悪化コストの口座を独立して初期化する。費用と保有時価の根拠は各行の公開用source_fileに保存する。

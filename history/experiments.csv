@@ -1,2 +1,3 @@
 experiment_id,registered_date,start_date,status,protocol_id,configuration_file,report_file
 EXP-2026-10-09,2026-10-09,2026-10-15,active,EP-1,rules/experiment_config.json,reports/experiments/2026-10-19.md
+EXP-2026-12-07,2026-12-07,,registered,EP-1,rules/experiment_config.json,reports/experiments/2026-12-07.md

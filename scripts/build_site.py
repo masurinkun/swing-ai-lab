@@ -14,6 +14,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Callable
 from zoneinfo import ZoneInfo
+from selection_comparison import ARMS, CAPITAL, registrations, paired_performance
 from research_checks import aggregate_trades, trade_pnl, validate
 
 
@@ -301,7 +302,7 @@ class SiteBuilder:
                           for r in read_csv(ROOT / "history/order_readiness.csv")}
         self.evaluations = read_csv(ROOT / "history/evaluations.csv")
         self.audits = read_csv(ROOT / "history/audit.csv")
-        self.trades = read_csv(ROOT / "history/trade_results.csv")
+        self.trades = [r for r in read_csv(ROOT / "history/trade_results.csv") if r["strategy_id"] not in ARMS]
         self.markets = read_csv(ROOT / "history/market_environment.csv")
         self.rule_markdown = read_text(ROOT / "rules/current_rules.md")
         self.improvement_markdown = read_text(ROOT / "rules/improvement_history.md")
@@ -583,6 +584,39 @@ class SiteBuilder:
             count = "未確認"
         return f"選定 {len(rows)}銘柄 ／ 公開モデルで注文可能 {count}"
 
+    def selection_comparison(self) -> str:
+        runs = registrations(ROOT)
+        navs = read_csv(ROOT / "history/portfolio_daily.csv")
+        holidays = {r["date"] for path in (ROOT / "data").glob("jpx_holidays_*.csv") for r in read_csv(path)}
+        status, result = paired_performance(runs, navs, holidays)
+        if result is None:
+            summary = status
+            body = "<p>両方式の日次残高がそろうと、費用控除後の損益と差がここに表示されます。</p>"
+        else:
+            difference = result["affordable"][0] - result["original"][0]
+            leader = ARMS["affordable"] if difference > 0 else ARMS["original"]
+            summary = f"{leader}が {abs(difference):,.0f}円上回っています" if difference else "両方式の純資産は同額です"
+            rows = []
+            fills = [r for r in read_csv(ROOT / "history/trade_results.csv")
+                     if r["cost_model_id"] == "hypothetical_base" and r["audit_status"] == "verified"
+                     and r["status"] in ("closed", "open") and min(runs) <= r["entry_date"] <= status]
+            for arm, (value, drawdown) in result.items():
+                pnl = value - CAPITAL
+                rows.append(f'<tr><th scope="row">{ARMS[arm]}</th><td>{pnl:+,.0f}円</td>'
+                            f'<td>{format_percent(100 * pnl / CAPITAL)}</td><td>{format_percent(drawdown)}</td>'
+                            f'<td>{sum(r["strategy_id"] == arm for r in fills)}件</td></tr>')
+            body = (f'<p>比較期間 {format_date(min(runs))} 〜 {format_date(status)}。現金と保有中の株の時価を含みます。</p>'
+                    '<div class="table-scroll"><table><thead><tr><th>選び方</th><th>累計損益</th><th>収益率</th>'
+                    f'<th>最大下落率</th><th>仮想約定</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>')
+        if runs and runs[max(runs)] is not None:
+            week = max(runs)
+            picks = runs[week]
+            weekly = " ／ ".join(f'{name} {len(picks[arm])}銘柄' for arm, name in ARMS.items())
+            body += f'<p><a class="text-link" href="../reports/screening/{week}/">{format_date(week)} の選定</a>　{weekly}</p>'
+        return f"""<section class="content-card" id="selection-comparison"><h2>どちらの選び方が好成績？</h2>
+<p><strong>{summary}</strong></p><p>従来方式と、1単元が資金枠・損失上限に収まる銘柄から選ぶ方式を、各100万円で比較します。</p>
+{body}<a class="text-link" href="../reports/experiments/2026-12-07/">選び方と費用の条件を見る →</a></section>"""
+
     def selection_results(self) -> str:
         marks = {(r["recommendation_date"], r["stock_code"], r["horizon_sessions"]): r
                  for r in read_csv(ROOT / "history/mark_returns.csv") if r["audit_status"] == "verified"}
@@ -650,7 +684,7 @@ class SiteBuilder:
 <div class="holding-summary">{''.join(summaries)}</div>
 <p class="holding-note">評価基準日 {format_date(as_of)} ／ 費用・配当を除く。各期間に達した銘柄を同じ重みで集計。</p>
 </div></section>
-<div class="shell page-content results-content"><section class="content-card"><h2>銘柄ごとの成績</h2>
+<div class="shell page-content results-content">{self.selection_comparison()}<section class="content-card"><h2>銘柄ごとの成績</h2>
 <p>買い条件を満たさなかった候補も値動きを追います。評価済みの銘柄を先に表示します。条件付き売買の欄には、公開モデルでの約定状況と決済後の損益を載せています。</p>
 <div class="table-scroll"><table class="selection-returns"><thead><tr><th>銘柄・推薦日</th><th>翌営業日の始値</th>
 <th>5営業日</th><th>10営業日</th><th>20営業日</th><th>推薦時の注文可否</th><th>条件付き売買の結果</th></tr></thead>
