@@ -1,0 +1,81 @@
+{
+  "screening_date": "2026-12-07",
+  "retrieved_at": "2026-12-07T08:20:00+09:00",
+  "last_closed_session": "2026-12-04",
+  "universe_count": 34,
+  "market": {
+    "regime": "Neutral",
+    "strategy": "確定反発後の押し目買い・金曜急落後の現在値追随は避ける",
+    "nikkei225": 59944.73,
+    "nikkei_weekly_pct": 2.10,
+    "topix": 3916.37,
+    "topix_weekly_pct": 2.65,
+    "growth250": 696.08,
+    "growth250_weekly_pct": 2.31,
+    "usd_jpy": 160.94,
+    "us_10y_yield_pct": 5.02,
+    "dow": 50760.79,
+    "dow_weekly_pct": -0.03,
+    "nasdaq": 24186.78,
+    "nasdaq_weekly_pct": 0.24,
+    "sp500": 7297.07,
+    "sp500_weekly_pct": -0.01,
+    "sox": 9362.48,
+    "sox_weekly_pct": 1.91,
+    "vix": 21.67,
+    "wti": 83.15,
+    "prime_breadth_weekly": {"up": 1030, "down": 490, "unchanged_or_other": 26},
+    "sector_summary": "27業種上昇・6業種下落。非鉄+8.63%、電気機器+5.65%、電気ガス+4.66%、機械+4.61%、化学+3.90%。輸送用機器+1.95%、卸売+2.82%。下位はその他製品-2.84%、小売-2.78%、不動産-1.98%。",
+    "foreign_flow_latest": "11月24〜27日の二市場現物は海外投資家3,948億円売り越し、個人5,397億円売り越し、信託銀行5,493億円買い越し、法人7,863億円買い越し。"
+  },
+  "selected": [
+    {"rank": 1, "stock_code": "6501", "stock_name": "日立製作所", "close": 5682, "score": 87, "entry_low": 5480, "entry_high": 5550, "stop": 5320, "target1": 5900, "target2": 6100, "status": "conditional_wait_for_future_bullish_reversal", "public_model_allocation": 0},
+    {"rank": 2, "stock_code": "7267", "stock_name": "本田技研工業", "close": 1834, "score": 86, "entry_low": 1780, "entry_high": 1805, "stop": 1765, "target1": 1865, "target2": 1940, "status": "conditional_wait_for_future_bullish_reversal", "public_model_allocation": 100},
+    {"rank": 3, "stock_code": "8058", "stock_name": "三菱商事", "close": 5335, "score": 83, "entry_low": 5200, "entry_high": 5270, "stop": 5100, "target1": 5525, "target2": 5700, "status": "conditional_wait_for_future_bullish_reversal", "public_model_allocation": 0}
+  ],
+  "selection_comparison": {
+    "experiment_id": "EXP-2026-12-07",
+    "original": ["6501", "7267", "8058"],
+    "affordable": ["7267", "8001"],
+    "difference": "日立と三菱商事は1単元代金が25万円枠を超える。ホンダと伊藤忠は基準費用を含む1単元代金25万円以内かつ予定損失5,000円以内。"
+  },
+  "due_mark_returns": [
+    {"recommendation_date": "2026-11-16", "stock_code": "8001", "horizon_sessions": 10, "base_open": 2376.5, "end_close": 2359, "return_pct": -0.7364},
+    {"recommendation_date": "2026-11-16", "stock_code": "6758", "horizon_sessions": 10, "base_open": 4210, "end_close": 4329, "return_pct": 2.8266},
+    {"recommendation_date": "2026-11-02", "stock_code": "4661", "horizon_sessions": 20, "base_open": 3500, "end_close": 3781, "return_pct": 8.0286},
+    {"recommendation_date": "2026-11-02", "stock_code": "4502", "horizon_sessions": 20, "base_open": 6604, "end_close": 7122, "return_pct": 7.8437}
+  ],
+  "prior_candidate_status": [
+    {"stock_code": "2503", "status": "signal_confirmed_no_public_allocation", "detail": "12月1日に3040〜3070円帯へ接触して陽線反発したが公開モデルは単元資金制約。後付け約定にしない。"},
+    {"stock_code": "7751", "status": "active_no_signal", "detail": "12月4日まで4870〜4920円帯へ未接触。"},
+    {"stock_code": "7203", "status": "active_no_signal", "detail": "12月4日まで3290〜3340円帯へ未接触。"},
+    {"stock_code": "4503", "status": "active_no_signal", "detail": "12月4日まで2680〜2720円帯へ未接触。期限は12月7日引け。"},
+    {"stock_code": "2269", "status": "signal_without_preregistered_order", "detail": "既存反発シグナルは再利用せず、公開モデル資金制約のため後付け約定にしない。"},
+    {"stock_code": "8766", "status": "prior_A_no_entry_BC_open", "detail": "A群は11月24日上限超で未約定。B/C比較は12月7日引けの固定期限前。"}
+  ],
+  "data_gaps": [
+    "一目均衡表",
+    "個別空売り内訳の全件比較",
+    "リアルタイムの定量的セクター資金流入",
+    "個人の実手数料・余力・注文画面",
+    "3候補の次回決算確定日"
+  ],
+  "sources": [
+    "https://www.traders.co.jp/market_jp/",
+    "https://s.kabutan.jp/news/n202612050121/",
+    "https://www.jpx.co.jp/markets/statistics-equities/investor-type/t13vrt000002qtyj-att/stock_1_w_20261124_20261127.pdf",
+    "https://www.tokiomarineam.co.jp/market/market_report/2026/itkl8f00000007yd-att/F_20261204_TMAM_Weekly_Report.pdf",
+    "https://www.cboe.com/tradable-products/vix",
+    "https://ycharts.com/indices/%5ESOX/level",
+    "https://www.federalreserve.gov/releases/h15/",
+    "https://www.pflpetroleum.com/reports/petroleum-daily-report-12-4-2026/",
+    "https://fs2.magicalir.net/tdnet/2026/6501/20261028557937.pdf",
+    "https://global.honda/jp/investors/library/filings/auto_20261109568828/pdfFile.pdf",
+    "https://www.mitsubishicorp.com/jp/ja/ir/library/earnings/pdf/202611j.pdf",
+    "https://www.itochu.co.jp/ja/ir/financial_statements/2027/__icsFiles/afieldfile/2026/11/04/27_2nd_01.pdf",
+    "https://s.kabutan.jp/stocks/6501/historical_margins/daily/",
+    "https://s.kabutan.jp/stocks/7267/historical_margins/daily/",
+    "https://kabucode.jp/stocks/8058/",
+    "https://kabumatome.com/stockinfo/8001/?PageSpeed=noscript"
+  ]
+}

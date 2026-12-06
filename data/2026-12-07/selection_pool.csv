@@ -1,0 +1,5 @@
+priority,stock_code,sector,lot_size,entry_limit,stop_price,target_price,terms_file
+1,6501,電気機器,100,5550,5320,5900,data/2026-12-07/candidate_terms.json
+2,7267,輸送用機器,100,1805,1765,1865,data/2026-12-07/candidate_terms.json
+3,8058,卸売業,100,5270,5100,5525,data/2026-12-07/candidate_terms.json
+4,8001,卸売業,100,2330,2290,2390,data/2026-12-07/candidate_terms.json

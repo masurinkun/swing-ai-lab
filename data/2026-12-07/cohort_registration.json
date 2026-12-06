@@ -1,0 +1,28 @@
+{
+  "experiment_id": "EXP-2026-10-09",
+  "cohort_id": "C20261207",
+  "registered_at": "2026-12-07T08:20:00+09:00",
+  "recommendation_date": "2026-12-07",
+  "order_date": "2026-12-08",
+  "fixed_exit_date": "2026-12-21",
+  "public_model": {
+    "initial_capital_jpy": 1000000,
+    "per_name_limit_jpy": 250000,
+    "cost_models": ["hypothetical_base", "hypothetical_stress"]
+  },
+  "strategy_b": {
+    "stock_code": "7267",
+    "shares": 100,
+    "lot_size": 100,
+    "allocation_reason": "Highest-ranked original recommendation that fits the public-model per-name capital limit at the last confirmed close. Entry price will be the actual December 8 open and must remain within the frozen allocation."
+  },
+  "strategy_c": {
+    "stock_code": "1306",
+    "shares": 600,
+    "lot_size": 10,
+    "allocation_reason": "TOPIX ETF comparison using the same JPY250,000 name allocation; actual December 8 open must remain within the frozen allocation."
+  },
+  "strategy_a": "No plan at registration because all post-screening EP-1 signals are pending.",
+  "strategy_d": "Cash.",
+  "real_order": false
+}

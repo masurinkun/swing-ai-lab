@@ -1,0 +1,39 @@
+{
+  "experiment_id": "EXP-2026-10-09",
+  "updated_at": "2026-12-07T08:20:00+09:00",
+  "last_closed_session": "2026-12-04",
+  "closed_cohort": {
+    "cohort_id": "C20261116",
+    "entry_date": "2026-11-17",
+    "exit_date": "2026-12-01",
+    "strategy_b": {
+      "stock_code": "8001",
+      "entry_price": 2376.5,
+      "exit_price": 2359,
+      "shares": 100,
+      "base": {"fees_jpy": 474, "slippage_jpy": 474, "net_pnl_jpy": -2698},
+      "stress": {"fees_jpy": 474, "slippage_jpy": 1184, "net_pnl_jpy": -3408}
+    },
+    "strategy_c": {
+      "stock_code": "1306",
+      "entry_price": 408,
+      "exit_price": 411,
+      "shares": 610,
+      "base": {"fees_jpy": 500, "slippage_jpy": 500, "net_pnl_jpy": 830},
+      "stress": {"fees_jpy": 500, "slippage_jpy": 1249, "net_pnl_jpy": 81}
+    }
+  },
+  "open_cohort": {
+    "cohort_id": "C20261123",
+    "fixed_exit_date": "2026-12-07",
+    "status": "open_before_the_december_7_close",
+    "strategy_b": {"stock_code": "8766", "entry_price": 578, "shares": 400},
+    "strategy_c": {"stock_code": "1306", "entry_price": 392, "shares": 630}
+  },
+  "portfolio_reconciliation": {
+    "as_of": "2026-12-04",
+    "base": {"A": 1000000, "B": 1033836, "C": 1000096, "D": 1000000},
+    "stress": {"A": 1000000, "B": 1031379, "C": 997512, "D": 1000000}
+  },
+  "real_order": false
+}

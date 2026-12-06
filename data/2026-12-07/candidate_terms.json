@@ -1,0 +1,68 @@
+{
+  "screening_date": "2026-12-07",
+  "registered_at": "2026-12-07T08:20:00+09:00",
+  "last_closed_session": "2026-12-04",
+  "trigger_rule": "After screening, wait for a completed daily bullish candle that touches the frozen entry band, stays above the stop, and closes at or above the entry-band floor; assess after close only.",
+  "candidates": [
+    {
+      "priority": 1,
+      "stock_code": "6501",
+      "stock_name": "日立製作所",
+      "sector": "電気機器",
+      "lot_size": 100,
+      "entry_low": 5480,
+      "entry_limit": 5550,
+      "stop_price": 5320,
+      "target_price": 5900,
+      "target2": 6100,
+      "deadline": "2026-12-21",
+      "invalidation": "A pre-signal completed bar at or below JPY5,320, a downward earnings revision, a material project or regulatory deterioration, or inconsistent adjustment evidence.",
+      "score": 87
+    },
+    {
+      "priority": 2,
+      "stock_code": "7267",
+      "stock_name": "本田技研工業",
+      "sector": "輸送用機器",
+      "lot_size": 100,
+      "entry_low": 1780,
+      "entry_limit": 1805,
+      "stop_price": 1765,
+      "target_price": 1865,
+      "target2": 1940,
+      "deadline": "2026-12-21",
+      "invalidation": "A pre-signal completed bar at or below JPY1,765, a downward earnings revision, a material recall or production disruption, or inconsistent adjustment evidence.",
+      "score": 86
+    },
+    {
+      "priority": 3,
+      "stock_code": "8058",
+      "stock_name": "三菱商事",
+      "sector": "卸売業",
+      "lot_size": 100,
+      "entry_low": 5200,
+      "entry_limit": 5270,
+      "stop_price": 5100,
+      "target_price": 5525,
+      "target2": 5700,
+      "deadline": "2026-12-21",
+      "invalidation": "A pre-signal completed bar at or below JPY5,100, a downward earnings revision, a material commodity or investment impairment, or inconsistent adjustment evidence.",
+      "score": 83
+    },
+    {
+      "priority": 4,
+      "stock_code": "8001",
+      "stock_name": "伊藤忠商事",
+      "sector": "卸売業",
+      "lot_size": 100,
+      "entry_low": 2310,
+      "entry_limit": 2330,
+      "stop_price": 2290,
+      "target_price": 2390,
+      "target2": 2450,
+      "deadline": "2026-12-21",
+      "invalidation": "A pre-signal completed bar at or below JPY2,290, a downward earnings revision, a material investment impairment, or inconsistent adjustment evidence.",
+      "score": 82
+    }
+  ]
+}
