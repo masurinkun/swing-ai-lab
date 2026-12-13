@@ -1,0 +1,53 @@
+{
+  "screening_date": "2026-12-14",
+  "registered_at": "2026-12-14T08:20:00+09:00",
+  "last_closed_session": "2026-12-11",
+  "trigger_rule": "After screening, wait for a completed daily bullish candle that touches the frozen entry band, stays above the stop, and closes at or above the entry-band floor; assess after close only.",
+  "candidates": [
+    {
+      "priority": 1,
+      "stock_code": "2269",
+      "stock_name": "明治ホールディングス",
+      "sector": "食料品",
+      "lot_size": 100,
+      "entry_low": 4700,
+      "entry_limit": 4760,
+      "stop_price": 4620,
+      "target_price": 4980,
+      "target2": 5150,
+      "deadline": "2026-12-28",
+      "invalidation": "A post-screening pre-signal completed bar at or below JPY4,620, a downward earnings revision, a material food or pharmaceutical deterioration, or inconsistent adjustment evidence.",
+      "score": 88
+    },
+    {
+      "priority": 2,
+      "stock_code": "6702",
+      "stock_name": "富士通",
+      "sector": "電気機器",
+      "lot_size": 100,
+      "entry_low": 3820,
+      "entry_limit": 3900,
+      "stop_price": 3720,
+      "target_price": 4200,
+      "target2": 4400,
+      "deadline": "2026-12-28",
+      "invalidation": "A post-screening pre-signal completed bar at or below JPY3,720, a downward earnings revision, a material project deterioration, or inconsistent adjustment evidence.",
+      "score": 82
+    },
+    {
+      "priority": 3,
+      "stock_code": "8766",
+      "stock_name": "東京海上ホールディングス",
+      "sector": "保険業",
+      "lot_size": 100,
+      "entry_low": 570,
+      "entry_limit": 580,
+      "stop_price": 558,
+      "target_price": 615,
+      "target2": 635,
+      "deadline": "2026-12-28",
+      "invalidation": "A post-screening pre-signal completed bar at or below JPY558, a downward earnings revision, a material catastrophe or reserve deterioration, or inconsistent adjustment evidence.",
+      "score": 80
+    }
+  ]
+}

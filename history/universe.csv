@@ -200,3 +200,37 @@ screening_date,stock_code,sector,technical_score,fundamental_score,supply_score,
 2026-12-07,9101,海運業,,,,,,false,downtrend_at_first_pass,75日線下・25日線下向きで基調回復未完了,data/2026-12-07/research_facts.json
 2026-12-07,9432,情報・通信業,,,,,,false,earnings_deterioration,上期営業利益-12.2%・親会社利益-16.0%で業績悪化除外,data/2026-12-07/research_facts.json
 2026-12-07,9433,情報・通信業,,,,,,false,downtrend_at_first_pass,20日線・25日線・75日線をすべて下回る,data/2026-12-07/research_facts.json
+2026-12-14,1306,ETF,,,,,,false,benchmark_instrument,比較用TOPIX ETFで個別株候補外,data/2026-12-14/research_facts.json
+2026-12-14,1605,鉱業,,,,,,false,downtrend_at_first_pass,75日線・25日線下で20日騰落率-7.63%,data/2026-12-14/research_facts.json
+2026-12-14,2269,食料品,33,24,19,7,5,true,,Risk Offのため推薦数を1銘柄に絞り現在値追随は避ける,data/2026-12-14/research_facts.json
+2026-12-14,2503,食料品,,,,,,false,,11月30日候補が12月14日引けまで有効で重複推薦を避けた,data/2026-12-14/research_facts.json
+2026-12-14,2914,食料品,,,,,,false,downtrend_at_first_pass,75日線・25日線下で中期基調が弱い,data/2026-12-14/research_facts.json
+2026-12-14,4063,化学,,,,,,false,downtrend_at_first_pass,20日線・25日線・75日線を下回る,data/2026-12-14/research_facts.json
+2026-12-14,4502,医薬品,,,,,,false,,5日騰落率-3.95%・MACDがSignal下で反発確認不足,data/2026-12-14/research_facts.json
+2026-12-14,4503,医薬品,,,,,,false,,5日騰落率-6.30%・MACDがSignal下で急落後の反発未確認,data/2026-12-14/research_facts.json
+2026-12-14,4519,医薬品,,,,,,false,,20日線下・MACDがSignal下で候補上位より弱い,data/2026-12-14/research_facts.json
+2026-12-14,4568,医薬品,,,,,,false,,信用倍率15.19倍と5日線下を減点し明治HDを優先,data/2026-12-14/research_facts.json
+2026-12-14,4661,サービス業,,,,,,false,,20日線・25日線下でMACDがSignal下,data/2026-12-14/research_facts.json
+2026-12-14,5020,石油・石炭製品,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-6.92%,data/2026-12-14/research_facts.json
+2026-12-14,6098,サービス業,,,,,,false,downtrend_at_first_pass,主要移動平均線をすべて下回り20日騰落率-3.80%,data/2026-12-14/research_facts.json
+2026-12-14,6301,機械,,,,,,false,downtrend_at_first_pass,75日線・25日線下で20日騰落率-6.33%,data/2026-12-14/research_facts.json
+2026-12-14,6501,電気機器,,,,,,false,invalidated_existing_term,12月11日終値5306円が既存無効化水準5320円以下,data/2026-12-14/research_facts.json
+2026-12-14,6503,電気機器,,,,,,false,downtrend_at_first_pass,75日線下・5日騰落率-5.47%,data/2026-12-14/research_facts.json
+2026-12-14,6702,電気機器,33,21,14,7,7,false,,共通適格候補だが調整後営業利益-6.1%・信用倍率11.90倍・急伸後を減点,data/2026-12-14/research_facts.json
+2026-12-14,6758,電気機器,,,,,,false,,20日線・25日線下でMACDがSignal下,data/2026-12-14/research_facts.json
+2026-12-14,6857,電気機器,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-14.96%,data/2026-12-14/research_facts.json
+2026-12-14,7011,機械,,,,,,false,downtrend_at_first_pass,75日線下・25日線下向きで中期基調が弱い,data/2026-12-14/research_facts.json
+2026-12-14,7203,輸送用機器,,,,,,false,,11月30日候補が12月14日引けまで有効で重複推薦を避けた,data/2026-12-14/research_facts.json
+2026-12-14,7267,輸送用機器,,,,,,false,,12月7日候補が期限内。12月11日はEntry帯接触も陰線でシグナルなし,data/2026-12-14/research_facts.json
+2026-12-14,7751,電気機器,,,,,,false,,11月30日候補が12月14日引けまで有効で重複推薦を避けた,data/2026-12-14/research_facts.json
+2026-12-14,8001,卸売業,,,,,,false,invalidated_existing_term,12月8日終値2284円が比較候補の無効化水準2290円以下,data/2026-12-14/research_facts.json
+2026-12-14,8031,卸売業,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-10.65%,data/2026-12-14/research_facts.json
+2026-12-14,8053,卸売業,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-10.05%,data/2026-12-14/research_facts.json
+2026-12-14,8058,卸売業,,,,,,false,,12月7日候補が期限内。12月9日寄りは買い上限超過で未約定,data/2026-12-14/research_facts.json
+2026-12-14,8306,銀行業,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-12.55%,data/2026-12-14/research_facts.json
+2026-12-14,8316,銀行業,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-10.69%,data/2026-12-14/research_facts.json
+2026-12-14,8411,銀行業,,,,,,false,downtrend_at_first_pass,主要移動平均線下・20日騰落率-9.94%,data/2026-12-14/research_facts.json
+2026-12-14,8766,保険業,28,24,12,9,7,false,,共通適格候補だが20日線・25日線下と信用倍率14.53倍を減点,data/2026-12-14/research_facts.json
+2026-12-14,9101,海運業,,,,,,false,downtrend_at_first_pass,75日線・25日線下で中期基調が弱い,data/2026-12-14/research_facts.json
+2026-12-14,9432,情報・通信業,,,,,,false,earnings_deterioration,テクニカル回復も上期営業利益・親会社利益の悪化をハード除外,data/2026-12-14/research_facts.json
+2026-12-14,9433,情報・通信業,,,,,,false,,75日線下で候補上位より中期基調が弱い,data/2026-12-14/research_facts.json

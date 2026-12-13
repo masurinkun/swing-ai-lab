@@ -1,0 +1,4 @@
+priority,stock_code,sector,lot_size,entry_limit,stop_price,target_price,terms_file
+1,2269,食料品,100,4760,4620,4980,data/2026-12-14/candidate_terms.json
+2,6702,電気機器,100,3900,3720,4200,data/2026-12-14/candidate_terms.json
+3,8766,保険業,100,580,558,615,data/2026-12-14/candidate_terms.json

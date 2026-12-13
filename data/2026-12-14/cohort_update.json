@@ -1,0 +1,27 @@
+{
+  "updated_at": "2026-12-14T08:20:00+09:00",
+  "last_valuation_date": "2026-12-11",
+  "closed_cohort": {
+    "recommendation_date": "2026-11-23",
+    "exit_date": "2026-12-07",
+    "B_8766": {"entry":578,"exit":595.5,"shares":400,"base_net_pnl":6062,"stress_net_pnl":5357},
+    "C_1306": {"entry":392,"exit":409.2,"shares":630,"base_net_pnl":9826,"stress_net_pnl":9069}
+  },
+  "opened_cohort": {
+    "recommendation_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "B_7267": {"entry":1898,"shares":100},
+    "C_1306": {"entry":404.7,"shares":600},
+    "exit_deadline": "2026-12-21"
+  },
+  "portfolio_nav_2026_12_11": {
+    "hypothetical_base": {"A":1000000,"B":1019340,"C":993154,"D":1000000},
+    "hypothetical_stress": {"A":1000000,"B":1016240,"C":989819,"D":1000000}
+  },
+  "selection_experiment": {
+    "status": "Both arms remain all cash through December 11.",
+    "original": "Hitachi was unaffordable, Mitsubishi's December 9 open exceeded its frozen limit after the signal, and Honda had no bullish signal.",
+    "affordable": "Itochu invalidated before a signal and Honda had no bullish signal."
+  },
+  "real_order": false
+}
