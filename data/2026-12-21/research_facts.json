@@ -1,0 +1,21 @@
+{
+  "screening_date":"2026-12-21",
+  "retrieved_at":"2026-12-21T08:00:00+09:00",
+  "last_closed_session":"2026-12-18",
+  "market":{"nikkei225":60482.35,"topix":3844.38,"growth250":688.06,"usd_jpy":161.68,"us10y":4.98,"dow":49574.63,"nasdaq":24888.18,"sox":10194.41,"vix":17.39,"wti":81.25,"regime":"Neutral"},
+  "sector_week":{"up":22,"down":11,"leaders":["電気機器 +6.07%","非鉄金属 +5.88%","情報・通信 +5.45%"],"laggards":["鉱業 -3.17%","保険業 -2.95%","医薬品 -2.59%"]},
+  "flows":{"foreign_cash_jpy_billion":-490.0,"individual_cash_jpy_billion":371.2,"period":"2026-12-07/2026-12-11","note":"海外投資家は6週連続売り越し"},
+  "company_facts":{"6501":{"credit_ratio":6.41,"results":"上期売上収益5.614兆円（+17.3%）、調整後営業利益6432.6億円（+26.6%）"},"6503":{"credit_ratio":23.04,"results":"上期売上高3.125兆円（+14.4%）、営業利益3581.12億円（+59.6%）。最大2000億円の自己株買い"},"4568":{"credit_ratio":18.41,"results":"上期売上収益1.17兆円（+19.7%）、営業利益1938億円（+34.4%）"},"6702":{"credit_ratio":12.46,"results":"上期売上収益1.626兆円（+3.8%）、調整後営業利益は前年同期比-6.1%"}},
+  "sources":[
+    "https://indexes.nikkei.co.jp/nkave/archives/summary?dt=10262026&idx=nk225",
+    "https://finance.matsui.co.jp/stock/index?mnu=hd",
+    "https://s.minkabu.jp/stock/7383/news/4688654",
+    "https://apnews.com/article/stocks-markets-rates-oil-nvidia-a75a8821396d828af35003cb0aafb3b7",
+    "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-18/",
+    "https://www2.jpx.co.jp/disc/65030/140120261029560293.pdf",
+    "https://www2.jpx.co.jp/disc/65030/140120261030561439.pdf",
+    "https://www2.jpx.co.jp/disc/45680/140120261028556619.pdf",
+    "https://www2.jpx.co.jp/disc/67020/140120261029559089.pdf"
+  ],
+  "limitations":["一目均衡表未取得","個別空売り内訳未取得","リアルタイム定量的セクター資金流入未取得","各社の次回決算日は会社正式発表を未確認"]
+}

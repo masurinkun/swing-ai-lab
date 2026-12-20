@@ -1,0 +1,12 @@
+{
+  "screening_date": "2026-12-21",
+  "registered_at": "2026-12-21T08:20:00+09:00",
+  "last_closed_session": "2026-12-18",
+  "trigger_rule": "After screening, wait for a completed daily bullish candle that touches the frozen entry band, stays above the stop, and closes at or above the entry-band floor; assess after close only.",
+  "candidates": [
+    {"priority":1,"stock_code":"6501","stock_name":"日立製作所","sector":"電気機器","lot_size":100,"entry_low":5480,"entry_limit":5560,"stop_price":5320,"target_price":5920,"target2":6100,"deadline":"2027-01-06","invalidation":"A post-screening pre-signal completed bar at or below JPY5,320, a downward earnings revision, a material project deterioration, or inconsistent adjustment evidence.","score":88},
+    {"priority":2,"stock_code":"6503","stock_name":"三菱電機","sector":"電気機器","lot_size":100,"entry_low":4800,"entry_limit":4900,"stop_price":4680,"target_price":5260,"target2":5450,"deadline":"2027-01-06","invalidation":"A post-screening pre-signal completed bar at or below JPY4,680, a further downward earnings revision, a material mobility impairment, or inconsistent adjustment evidence.","score":86},
+    {"priority":3,"stock_code":"4568","stock_name":"第一三共","sector":"医薬品","lot_size":100,"entry_low":2860,"entry_limit":2920,"stop_price":2780,"target_price":3140,"target2":3300,"deadline":"2027-01-06","invalidation":"A post-screening pre-signal completed bar at or below JPY2,780, a downward earnings revision, a material clinical or regulatory setback, or inconsistent adjustment evidence.","score":82},
+    {"priority":4,"stock_code":"6702","stock_name":"富士通","sector":"電気機器","lot_size":100,"entry_low":3740,"entry_limit":3820,"stop_price":3620,"target_price":4100,"target2":4250,"deadline":"2027-01-06","invalidation":"A post-screening pre-signal completed bar at or below JPY3,620, a downward earnings revision, a material project deterioration, or inconsistent adjustment evidence.","score":81}
+  ]
+}

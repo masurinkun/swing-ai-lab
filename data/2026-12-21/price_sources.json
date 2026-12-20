@@ -1,0 +1,444 @@
+[
+  {
+    "stock_code": "1306",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/1306.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/1306_ohlcv.csv",
+    "sha256": "cb6d8e23110f7b2a509c5b24da45a4ef36f03aab91f9e159342f91524bbf696f",
+    "historical_dependency": "data/2026-12-14/1306_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "1605",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/1605.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/1605_ohlcv.csv",
+    "sha256": "0a3ca99b6155fd48603c0dfa575eabd2b3b1256db0fc3078b7cf1439633eb243",
+    "historical_dependency": "data/2026-12-14/1605_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "2269",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/2269.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/2269_ohlcv.csv",
+    "sha256": "4fd36a6f7765d899f750739f2e60be59a53cf5569be4812295a0a883c165d0d9",
+    "historical_dependency": "data/2026-12-14/2269_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "2503",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/2503.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/2503_ohlcv.csv",
+    "sha256": "6d8bfd82a8ea1b2522c0c72971b54b6a81167ac89d86e409b5405dafd4764a9f",
+    "historical_dependency": "data/2026-12-14/2503_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "2914",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/2914.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/2914_ohlcv.csv",
+    "sha256": "7c44ea9cc8678c88c3ccdf900086a86a7f9cbfb2391e03c4af3eb6bf971a19ab",
+    "historical_dependency": "data/2026-12-14/2914_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4063",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4063.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4063_ohlcv.csv",
+    "sha256": "93db9fbff4d3552bf173715c5dc48380cc0e2dddf0a559a63de1993a7f7a7e73",
+    "historical_dependency": "data/2026-12-14/4063_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4502",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4502.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4502_ohlcv.csv",
+    "sha256": "f2f572638c3b7bf3a4b2af7538a3b79eeec17e517fea0d2ec4ab44625e64745a",
+    "historical_dependency": "data/2026-12-14/4502_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4503",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4503.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4503_ohlcv.csv",
+    "sha256": "5c7b7969209018c8fdb3f072e1315b691781696cf65b5b844b670c4b8b6f4f5a",
+    "historical_dependency": "data/2026-12-14/4503_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4519",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4519.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4519_ohlcv.csv",
+    "sha256": "583c0fc49d9f575be870a3af7afe633f426d68b75729ce01b014af74854a5e70",
+    "historical_dependency": "data/2026-12-14/4519_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4568",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4568.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4568_ohlcv.csv",
+    "sha256": "dad42ea59770067bf43c13e90092cd6f86abac001c308ea9dfb05de3da7bac3b",
+    "historical_dependency": "data/2026-12-14/4568_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "4661",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/4661.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/4661_ohlcv.csv",
+    "sha256": "9acff7b063bff5fed77b73688fee9d2eb1efadcd4a3c458948f66b1cae1207aa",
+    "historical_dependency": "data/2026-12-14/4661_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "5020",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/5020.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/5020_ohlcv.csv",
+    "sha256": "73f5c5047fa6a6d65c325ae503e4b0d801a66c82e3ab3d17ae7867236a121448",
+    "historical_dependency": "data/2026-12-14/5020_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6098",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6098.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6098_ohlcv.csv",
+    "sha256": "db8f33060c78ea9065a63b34ef47df3c46aa806937a8ce0d3624d60b08fc9c6a",
+    "historical_dependency": "data/2026-12-14/6098_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6301",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6301.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6301_ohlcv.csv",
+    "sha256": "19666f0153821f66d8c086646c6c851922e50773a945b8989db988e771a3f2e2",
+    "historical_dependency": "data/2026-12-14/6301_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6501",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6501.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6501_ohlcv.csv",
+    "sha256": "477e5cc30a477ca8793d1f3a64d0951cc52dadae4253eff82453b4d00d331c51",
+    "historical_dependency": "data/2026-12-14/6501_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6503",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6503.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6503_ohlcv.csv",
+    "sha256": "0f46cd4a5765f9c178ee9696cfc642ef76bf57b995029c6ef49bf2b3dde1dc4b",
+    "historical_dependency": "data/2026-12-14/6503_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6702",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6702.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6702_ohlcv.csv",
+    "sha256": "1d8bca812d3d35858684189722d0a52b9d7c416eb6dfce9cb4402bf8964d1a66",
+    "historical_dependency": "data/2026-12-14/6702_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6758",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6758.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6758_ohlcv.csv",
+    "sha256": "6fa64458a3833ba9c0d5b915b432537aada37a86f02cad36eda0559fd3afa95d",
+    "historical_dependency": "data/2026-12-14/6758_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "6857",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/6857.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/6857_ohlcv.csv",
+    "sha256": "ba85eef9bbd1c72c83bca563a0b9d86370249ca682d78025fdec5fe56121a41d",
+    "historical_dependency": "data/2026-12-14/6857_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "7011",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/7011.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/7011_ohlcv.csv",
+    "sha256": "9cde07dd4870f787facdce22f13c6d9cb33f3872e71a22a67edf948d914d7042",
+    "historical_dependency": "data/2026-12-14/7011_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "7203",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/7203.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/7203_ohlcv.csv",
+    "sha256": "8193abc0279800fcba677aec60e2b9be30381e1959f8ecd6349096be8db937a3",
+    "historical_dependency": "data/2026-12-14/7203_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "7267",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/7267.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/7267_ohlcv.csv",
+    "sha256": "f4dc75cfc1b7e192240a3a2e5451dfdcf47f34e614533272a3eaf0aae3ac1ed8",
+    "historical_dependency": "data/2026-12-14/7267_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "7751",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/7751.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/7751_ohlcv.csv",
+    "sha256": "a2fc026194d690545d05483c51d46083f6a09fc07c39ef581e6456c673ba7718",
+    "historical_dependency": "data/2026-12-14/7751_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8001",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8001.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8001_ohlcv.csv",
+    "sha256": "33f873d4e4089086f44f4bc4642ab62d726a252a1d2f6a038c6213151fd0ea55",
+    "historical_dependency": "data/2026-12-14/8001_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8031",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8031.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8031_ohlcv.csv",
+    "sha256": "91aa4ac81e320297e6457c8a51f0034327a83276e7fe8efe6151548c54f5d367",
+    "historical_dependency": "data/2026-12-14/8031_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8053",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8053.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8053_ohlcv.csv",
+    "sha256": "dacb7db3d3d57c90331f5cba34429b091cafb13ec94067de1bc4442dfcced2aa",
+    "historical_dependency": "data/2026-12-14/8053_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8058",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8058.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8058_ohlcv.csv",
+    "sha256": "31cb3ba4c07521d4da13e3b32665dd7fc0470aba8241eb96f02c1f527377cb59",
+    "historical_dependency": "data/2026-12-14/8058_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8306",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8306.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8306_ohlcv.csv",
+    "sha256": "ecbda5b805ecdd8274f5c0f173c49e250e6d8ff71a067d911c466e79f290093a",
+    "historical_dependency": "data/2026-12-14/8306_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8316",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8316.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8316_ohlcv.csv",
+    "sha256": "4006781ce5560243b998680af44ce5aa3aeee4fb063a56911553e15ac308f642",
+    "historical_dependency": "data/2026-12-14/8316_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8411",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8411.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8411_ohlcv.csv",
+    "sha256": "dfc277f52f5ecd067d18d697a98be52bcbb1b77c728344f67e8b06a6e66e6683",
+    "historical_dependency": "data/2026-12-14/8411_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "8766",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/8766.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/8766_ohlcv.csv",
+    "sha256": "ce30a07357c2576e852bdba6d909896d6b075409b80a025370f4a9aca851e9c6",
+    "historical_dependency": "data/2026-12-14/8766_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "9101",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/9101.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/9101_ohlcv.csv",
+    "sha256": "f3f0524c38ba17ebe8bab52308068b83250cb15b632f3c63c49b9cbba171de5c",
+    "historical_dependency": "data/2026-12-14/9101_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "9432",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/9432.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/9432_ohlcv.csv",
+    "sha256": "80992fde11df443d64fc62f735404cb410cb3d253292314b9953847f0c892d7f",
+    "historical_dependency": "data/2026-12-14/9432_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  },
+  {
+    "stock_code": "9433",
+    "retrieved_at": "2026-12-21T08:00:00+09:00",
+    "urls": [
+      "https://finance.yahoo.co.jp/quote/9433.T/history?page=1"
+    ],
+    "provider": "Yahoo!ファイナンス日本版",
+    "path": "data/2026-12-21/9433_ohlcv.csv",
+    "sha256": "7cc8b7a2a25ec9528ad782cc0f97d8eb4ba35c491e60e8f0d0630c39af43fb00",
+    "historical_dependency": "data/2026-12-14/9433_ohlcv.csv",
+    "latest_date": "2026-12-18",
+    "adjustment_note": "Yahoo history adjusted-close field archived; prior archive extended with five newly closed sessions"
+  }
+]

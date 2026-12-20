@@ -8,10 +8,14 @@ from research_checks import ROOT, read_rows, session_after
 
 def schedule(root, as_of):
     recs=read_rows(root/'history/recommendations.csv')
-    holidays={r['date'] for r in read_rows(root/'data/jpx_holidays_2026.csv')}
+    holiday_files=sorted((root/'data').glob('jpx_holidays_*.csv'))
+    holidays={r['date'] for path in holiday_files for r in read_rows(path)}
     days=[]
-    d=date(2026,1,1)
-    while d.year==2026:
+    recommendation_years=[date.fromisoformat(r['recommendation_date']).year for r in recs]
+    start_year=min(recommendation_years)
+    end_year=max(date.fromisoformat(as_of).year + 1, max(recommendation_years))
+    d=date(start_year,1,1)
+    while d.year<=end_year:
         if d.weekday()<5 and str(d) not in holidays: days.append(str(d))
         d+=timedelta(days=1)
     marks={(r['recommendation_date'],r['stock_code'],r['horizon_sessions']) for r in read_rows(root/'history/mark_returns.csv') if r['audit_status']=='verified'}

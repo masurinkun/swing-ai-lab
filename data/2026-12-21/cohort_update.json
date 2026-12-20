@@ -1,0 +1,7 @@
+{
+  "as_of":"2026-12-18",
+  "retrieved_at":"2026-12-21T08:15:00+09:00",
+  "existing_terms":{"7267":{"screening_date":"2026-12-07","signal_date":"2026-12-18","result":"confirmed","evidence":"low 1765, close 1783, bullish close; stop is invalidated only below 1765"},"2269":{"screening_date":"2026-12-14","signal_date":"2026-12-18","result":"confirmed_but_capital_limit","evidence":"low 4700, close 4805, bullish close; one lot exceeds public model allocation"},"8058":{"screening_date":"2026-12-07","signal_date":"2026-12-16","result":"invalidated","evidence":"close 4946 below stop 5100"},"8766":{"screening_date":"2026-12-14","signal_date":"2026-12-14","result":"invalidated","evidence":"close 555.4 at or below stop 558 before signal"}},
+  "plans_registered":["EXP-2026-12-07-original-20261221-7267-hypothetical_base","EXP-2026-12-07-affordable-20261221-7267-hypothetical_base"],
+  "note":"Honda plans are valid only for the 2026-12-21 deadline session and are not assumed filled before that open."
+}
