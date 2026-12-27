@@ -421,9 +421,9 @@ class SiteBuilder:
   </div>
   <div class="trade-grid">
     <div><span>参考価格</span><strong>¥{format_price(row.get('reference_price'))}</strong></div>
-    <div><span>エントリー</span><strong>¥{format_number(row.get('entry_low'))}–{format_number(row.get('entry_high'))}</strong></div>
-    <div><span>損切り</span><strong class="negative">¥{format_number(row.get('stop_price'))}</strong></div>
-    <div><span>目標 1</span><strong class="positive">¥{format_number(row.get('target1'))}</strong></div>
+    <div><span>エントリー</span><strong>¥{format_price(row.get('entry_low'))}–{format_price(row.get('entry_high'))}</strong></div>
+    <div><span>損切り</span><strong class="negative">¥{format_price(row.get('stop_price'))}</strong></div>
+    <div><span>目標 1</span><strong class="positive">¥{format_price(row.get('target1'))}</strong></div>
   </div>
   <div class="card-copy"><span>選定理由</span><p>{reason}</p></div>
   <details><summary>主なリスク</summary><p>{risks}</p></details>
