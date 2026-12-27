@@ -1,0 +1,85 @@
+{
+  "screening_date": "2026-12-28",
+  "updated_at": "2026-12-28T08:24:53+09:00",
+  "observed_market": {
+    "domestic_close": "2026-12-25T15:30:00+09:00",
+    "nikkei225": [
+      60482.35,
+      60245.04
+    ],
+    "topix": [
+      3844.38,
+      3910.96
+    ],
+    "growth250": [
+      688.06,
+      686.23
+    ],
+    "prime_weekly_breadth": {
+      "up": 1199,
+      "down": 333,
+      "other": 11
+    },
+    "sector_weekly_breadth": {
+      "up": 30,
+      "down": 3
+    },
+    "sector_weekly_pct": {
+      "輸送用機器": 6.52,
+      "鉄鋼": 5.58,
+      "海運業": 5.43,
+      "情報・通信業": 3.23,
+      "電気機器": -0.24,
+      "非鉄金属": -1.22
+    },
+    "prime_daily_turnover_jpy_approx": 4325200000000,
+    "jpy_per_usd_boj_2026_12_25_1700": [
+      161.75,
+      161.89
+    ],
+    "us_regular_close_date": "2026-12-24",
+    "us_close": {
+      "dow": 50539.15,
+      "sp500": 7430.93,
+      "nasdaq": 25187.15,
+      "sox": 9743.25,
+      "vix": 14.82,
+      "us10y_pct": 5.03,
+      "wti_usd_ap": 80.23
+    },
+    "flow": {
+      "period": "2026-12-14/2026-12-18",
+      "coverage": "東証・名証の内国普通株式市場合計",
+      "foreign_net_jpy": -33693470000,
+      "individual_net_jpy": -427684250000,
+      "foreign_consecutive_net_sell_weeks": 8
+    },
+    "sector_flow_amount": null,
+    "regime": "Neutral",
+    "boj_policy_rate_pct": 1.5
+  },
+  "sources": {
+    "tokyo_close": "https://advance.quote.nomura.co.jp/meigara/nomura2/qsearch.exe?F=users%2Fnomura%2FTse",
+    "topix": "https://shikiho.toyokeizai.net/market/TOPIX",
+    "growth250": "https://s.kabutan.jp/stocks/0012/historical_prices/daily",
+    "sector": "https://s.kabutan.jp/news/n202612260034/",
+    "flows_jpx": "https://www.jpx.co.jp/markets/statistics-equities/investor-type/",
+    "flows_series": "https://s.minkabu.jp/news/4693491",
+    "fx_boj": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
+    "us_ap": "https://apnews.com/article/ceabc709c06e206927e661735bf34927",
+    "us_oil_ap": "https://apnews.com/article/479c58d8cc02b7e8fdba1d3caa8e09d1",
+    "us_digest": "https://digest.quantmarketsresearch.com/markets-daily-digest-2026-12-24/",
+    "jpx_calendar": "https://www.jpx.co.jp/calendar/index.html",
+    "boj_calendar": "https://www.boj.or.jp/about/calendar/",
+    "boj_policy": "https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+    "yahoo_terms": "https://support.yahoo-net.jp/SccFinance/s/article/H000011276",
+    "jpx_terms": "https://www.jpx.co.jp/term-of-use/index.html"
+  },
+  "selection_status": "incomplete",
+  "coverage": {
+    "planned_prime_names": 33,
+    "benchmark_etfs": 1,
+    "validated_ohlcv_panels": 0
+  },
+  "evidence_limit": "The initial pricing source terms prohibit automated extraction and external distribution. No compatible daily price panel was established for this run. This public evidence contains only market-level reported facts and independent assessments."
+}
