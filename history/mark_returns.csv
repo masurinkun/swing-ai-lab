@@ -47,3 +47,10 @@ recommendation_date,stock_code,horizon_sessions,base_date,base_open,end_date,end
 2026-12-07,8058,5,2026-12-08,5252,2026-12-14,5146,split_adjusted_price_only,-2.0183,verified,data/2026-12-21/8058_ohlcv.csv
 2026-11-16,8001,20,2026-11-17,2376.5,2026-12-15,2245,split_adjusted_price_only,-5.5333,verified,data/2026-12-21/8001_ohlcv.csv
 2026-11-16,6758,20,2026-11-17,4210,2026-12-15,4151,split_adjusted_price_only,-1.4014,verified,data/2026-12-21/6758_ohlcv.csv
+2026-11-23,4503,20,2026-11-24,2765.5,2026-12-21,2667.5,split_adjusted_price_only,-3.5437,verified,data/2026-12-28/4503_ohlcv.csv
+2026-11-23,2269,20,2026-11-24,4609,2026-12-21,4748,split_adjusted_price_only,3.0158,verified,data/2026-12-28/2269_ohlcv.csv
+2026-11-23,8766,20,2026-11-24,578,2026-12-21,571.3,split_adjusted_price_only,-1.1592,verified,data/2026-12-28/8766_ohlcv.csv
+2026-12-07,6501,10,2026-12-08,5517,2026-12-21,5899,split_adjusted_price_only,6.9241,verified,data/2026-12-28/6501_ohlcv.csv
+2026-12-07,7267,10,2026-12-08,1898,2026-12-21,1848,split_adjusted_price_only,-2.6344,verified,data/2026-12-28/7267_ohlcv.csv
+2026-12-07,8058,10,2026-12-08,5252,2026-12-21,5097,split_adjusted_price_only,-2.9513,verified,data/2026-12-28/8058_ohlcv.csv
+2026-12-14,2269,5,2026-12-15,4883,2026-12-21,4748,split_adjusted_price_only,-2.7647,verified,data/2026-12-28/2269_ohlcv.csv

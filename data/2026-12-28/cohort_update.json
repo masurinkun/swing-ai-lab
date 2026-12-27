@@ -1,0 +1,110 @@
+{
+  "as_of": "2026-12-25",
+  "updated_at": "2026-12-28T08:12:50+09:00",
+  "review": "reports/reviews/2026-12-28.md",
+  "pricing": [
+    "data/2026-12-28/7267_ohlcv.csv",
+    "data/2026-12-28/1306_ohlcv.csv",
+    "data/2026-12-28/6501_ohlcv.csv",
+    "data/2026-12-28/6503_ohlcv.csv",
+    "data/2026-12-28/4568_ohlcv.csv",
+    "data/2026-12-28/2269_ohlcv.csv"
+  ],
+  "existing_conditions": {
+    "6501": "12月21〜25日の安値は全日5,560円を上回り、既存条件は未成立。",
+    "6503": "12月21〜25日の安値は全日4,900円を上回り、既存条件は未成立。",
+    "4568": "12月21日の安値2,916.5円は帯に接触したが、始値2,970円・終値2,931.5円の陰線。以後25日まで帯に未接触。",
+    "2269": "12月18日に反発条件成立。公開モデル資金制約で注文なし。固定期限12月28日はまだ到来していない。"
+  },
+  "corporate_actions_sources": [
+    "https://www.jpx.co.jp/markets/equities/rights/index.html",
+    "https://global.honda/jp/investors/stock_bond/stock.html",
+    "https://nextfunds.jp/sbisec/lineup/1306/"
+  ],
+  "benchmark_exits": [
+    {
+      "arm": "B",
+      "stock_code": "7267",
+      "cost": "hypothetical_base",
+      "entry": "1898",
+      "exit": "1848",
+      "shares": 100,
+      "exit_date": "2026-12-21",
+      "fees_jpy": 375,
+      "slippage_jpy": 375,
+      "net_pnl_jpy": -5750,
+      "nav_jpy": 1023768
+    },
+    {
+      "arm": "C",
+      "stock_code": "1306",
+      "cost": "hypothetical_base",
+      "entry": "404.7",
+      "exit": "411.1",
+      "shares": 600,
+      "exit_date": "2026-12-21",
+      "fees_jpy": 489,
+      "slippage_jpy": 489,
+      "net_pnl_jpy": 2862,
+      "nav_jpy": 1001182
+    },
+    {
+      "arm": "B",
+      "stock_code": "7267",
+      "cost": "hypothetical_stress",
+      "entry": "1898",
+      "exit": "1848",
+      "shares": 100,
+      "exit_date": "2026-12-21",
+      "fees_jpy": 375,
+      "slippage_jpy": 937,
+      "net_pnl_jpy": -6312,
+      "nav_jpy": 1020392
+    },
+    {
+      "arm": "C",
+      "stock_code": "1306",
+      "cost": "hypothetical_stress",
+      "entry": "404.7",
+      "exit": "411.1",
+      "shares": 600,
+      "exit_date": "2026-12-21",
+      "fees_jpy": 489,
+      "slippage_jpy": 1224,
+      "net_pnl_jpy": 2127,
+      "nav_jpy": 997476
+    }
+  ],
+  "honda_comparison": [
+    {
+      "arm": "original",
+      "cost": "hypothetical_base",
+      "status": "ambiguous",
+      "observed_bar": {
+        "date": "2026-12-21",
+        "open": "1798",
+        "high": "1850",
+        "low": "1793",
+        "close": "1848",
+        "volume": "11910500",
+        "adjusted_close": "1848"
+      },
+      "reason": "仮想寄指は始値1798円で成立。高値1850円・安値1793円は利確/損切り水準に未到達。寄り付き当日のOCOと期限引け注文の排他手順が未確認で、退出と費用は未確定。"
+    },
+    {
+      "arm": "affordable",
+      "cost": "hypothetical_base",
+      "status": "ambiguous",
+      "observed_bar": {
+        "date": "2026-12-21",
+        "open": "1798",
+        "high": "1850",
+        "low": "1793",
+        "close": "1848",
+        "volume": "11910500",
+        "adjusted_close": "1848"
+      },
+      "reason": "仮想寄指は始値1798円で成立。高値1850円・安値1793円は利確/損切り水準に未到達。寄り付き当日のOCOと期限引け注文の排他手順が未確認で、退出と費用は未確定。"
+    }
+  ]
+}
